@@ -268,7 +268,7 @@
       class="sticky top-0 z-50 w-full bg-surface-container-lowest/90 dark:bg-inverse-surface/90 backdrop-blur-md shadow-sm dark:shadow-none">
       <div
         class="w-full max-w-7xl mx-auto px-margin flex items-center justify-between py-4">
-        <a class="flex items-center gap-2.5 group shrink-0" href="#"
+        <a class="flex items-center gap-2.5 group shrink-0" href="/index.html"
           ><img
             src="https://lh3.googleusercontent.com/aida-public/AB6AXuD7XXVxchQqtklOjx1Lh2xyMXCfFNaCRUuXq9D1qTlSELGeprNfCqF2PLhE80c7ZlegaX-apF427mppaCwNek8obAqKQtI4xJ_YZ-vNgavpzrYuKHg_lgANnJbBh3I3hjUiXDIFXwvmH7eUcPSkLbuh2ilZm9H8K8pFNwigFdQY-HTZB5MDUXfGv4G4DVQHgZyruFLhgqkvWfY_ySt_mDLgxtVeuTfx-JcW8JV3_tiOrZ9OUOzT6I16fw"
             alt="Sunrisers Digital Hub"
@@ -316,13 +316,25 @@
         <div class="flex items-center gap-4 shrink-0">
           <a
             class="hidden sm:inline-flex items-center gap-1.5 font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors"
-            href="tel:+910000000000">
+            href="tel:+919739932329"
+            onclick="
+              gtag('event', 'click', {
+                event_category: 'CTA',
+                event_label: 'Phone Call',
+              })
+            ">
             <span class="material-symbols-outlined text-[18px]">call</span>
-            <span>+91 —</span>
+            <span>+919739932329</span>
           </a>
           <a
             class="inline-flex items-center justify-center rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg px-5 py-3 primary-cta-shadow hover:-translate-y-0.5 transition-all duration-200 active:scale-95"
-            href="#contact">
+            href="#contact"
+            onclick="
+              gtag('event', 'click', {
+                event_category: 'CTA',
+                event_label: 'Free Consultation',
+              })
+            ">
             Get a Free Consultation
           </a>
         </div>
@@ -734,7 +746,7 @@
               <div class="pt-2">
                 <a
                   class="inline-flex items-center gap-2 rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg px-7 py-4 primary-cta-shadow hover:-translate-y-0.5 transition-all duration-200 active:scale-95"
-                  href="#contact">
+                  href="/about.html">
                   More About Us
                   <span class="material-symbols-outlined text-[18px]"
                     >arrow_forward</span
@@ -1938,7 +1950,13 @@
             <div class="flex flex-wrap items-center gap-4 shrink-0">
               <a
                 class="inline-flex items-center gap-2 rounded-full bg-surface-container-lowest text-primary font-label-lg text-label-lg px-7 py-4 hover:-translate-y-0.5 transition-all duration-200"
-                href="#contact">
+                href="/contact.html"
+                onclick="
+                  gtag('event', 'click', {
+                    event_category: 'CTA',
+                    event_label: 'Free Consultation',
+                  })
+                ">
                 Get a Free Consultation
                 <span class="material-symbols-outlined text-[18px]"
                   >arrow_forward</span
@@ -1946,7 +1964,15 @@
               </a>
               <a
                 class="inline-flex items-center gap-2 rounded-full bg-primary-container border border-on-primary/30 text-on-primary font-label-lg text-label-lg px-7 py-4 hover:bg-on-primary/10 transition-all duration-200"
-                href="#contact">
+                href="https://wa.me/+919739932329"
+                rel="noopener noreferrer"
+                target="_blank"
+                onclick="
+                  gtag('event', 'click', {
+                    event_category: 'CTA',
+                    event_label: 'WhatsApp Chat',
+                  })
+                ">
                 Chat with Us on WhatsApp
               </a>
             </div>
@@ -2102,7 +2128,10 @@
                 </div>
                 <button
                   class="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg px-8 py-4 primary-cta-shadow hover:-translate-y-0.5 transition-all duration-200 active:scale-95"
-                  type="submit">
+                  type="submit"
+                  onclick="
+                    gtag('event', 'cta_click', { location: 'contact_form' })
+                  ">
                   Contact Sunrisers Digital Hub
                   <span class="material-symbols-outlined text-[18px]"
                     >send</span
@@ -2461,6 +2490,15 @@
             }, 3000);
           });
       });
+    </script>
+
+    <script type="text/javascript">
+      <!-- target data- property -->
+      document
+        .getElementById('track-btn')
+        .addEventListener('click', function () {
+          fbq('track', 'Lead'); // Use 'trackCustom' for non-standard events
+        });
     </script>
   </body>
 </html>

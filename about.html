@@ -308,7 +308,13 @@
         <div class="flex items-center gap-3">
           <a
             class="hidden sm:inline-flex items-center justify-center rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg px-6 py-3 primary-cta-shadow hover:-translate-y-0.5 active:scale-95 transition-all duration-200"
-            href="#consultation">
+            href="#consultation"
+            onclick="
+              gtag('event', 'click', {
+                event_category: 'CTA',
+                event_label: 'Get a Free Consultation',
+              })
+            ">
             Get a Free Consultation
           </a>
           <button
@@ -355,12 +361,24 @@
           >
           <a
             class="py-2 text-on-surface-variant font-label-lg text-label-lg hover:text-primary"
-            href="#contact"
+            href="/contact.html"
+            onclick="
+              gtag('event', 'click', {
+                event_category: 'Navigation',
+                event_label: 'Contact',
+              })
+            "
             >Contact</a
           >
           <a
             class="mt-2 inline-flex items-center justify-center rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg px-6 py-3 primary-cta-shadow"
-            href="#consultation">
+            href="#consultation"
+            onclick="
+              gtag('event', 'click', {
+                event_category: 'CTA',
+                event_label: 'Get a Free Consultation',
+              })
+            ">
             Get a Free Consultation
           </a>
         </div>
@@ -400,7 +418,13 @@
             <div class="flex flex-wrap items-center gap-4 pt-2">
               <a
                 class="inline-flex items-center gap-2 rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg px-7 py-3.5 primary-cta-shadow hover:-translate-y-0.5 active:scale-95 transition-all duration-200"
-                href="#consultation">
+                href="#consultation"
+                onclick="
+                  gtag('event', 'click', {
+                    event_category: 'CTA',
+                    event_label: 'Get a Free Consultation',
+                  })
+                ">
                 <span>Get a Free Consultation</span>
                 <span class="material-symbols-outlined text-[18px]"
                   >arrow_forward</span
@@ -1431,14 +1455,26 @@
               <div class="flex flex-wrap items-center gap-4 shrink-0">
                 <a
                   class="inline-flex items-center justify-center rounded-full bg-surface-container-lowest text-primary font-label-lg text-label-lg px-7 py-3.5 hover:-translate-y-0.5 active:scale-95 transition-all duration-200 shadow-md"
-                  href="#contact">
+                  href="/contact.html"
+                  onclick="
+                    gtag('event', 'click', {
+                      event_category: 'CTA',
+                      event_label: 'Free Consultation',
+                    })
+                  ">
                   Get a Free Consultation
                 </a>
                 <a
                   class="inline-flex items-center gap-2 rounded-full bg-secondary-container text-on-primary font-label-lg text-label-lg px-7 py-3.5 hover:-translate-y-0.5 active:scale-95 transition-all duration-200 shadow-md"
-                  href="https://wa.me/910000000000"
+                  href="https://wa.me/+919739932329"
                   rel="noopener noreferrer"
-                  target="_blank">
+                  target="_blank"
+                  onclick="
+                    gtag('event', 'click', {
+                      event_category: 'CTA',
+                      event_label: 'WhatsApp Chat',
+                    })
+                  ">
                   <span class="material-symbols-outlined text-[18px]"
                     >chat</span
                   >

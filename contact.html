@@ -447,7 +447,7 @@
             <!-- Card 1: Call Us -->
             <a
               class="group bg-surface-container-lowest border border-outline-variant rounded-xl p-6 hover:-translate-y-1.5 hover:shadow-ambient transition-all duration-300"
-              href="tel:+918041238900">
+              href="tel:+919845732329">
               <div
                 class="w-12 h-12 rounded-xl bg-primary-fixed text-primary flex items-center justify-center mb-5 group-hover:bg-primary-container group-hover:text-on-primary transition-colors">
                 <span class="material-symbols-outlined">call</span>
@@ -458,7 +458,7 @@
               </p>
               <h2
                 class="mt-2 font-headline-sm text-headline-sm text-on-surface">
-                +91 80 4123 8900
+                +919845732329
               </h2>
               <p class="mt-1 font-body-md text-body-md text-on-surface-variant">
                 Direct agency desk line
@@ -650,7 +650,13 @@
                   class="pt-2 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                   <button
                     class="inline-flex items-center justify-center gap-2 rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg px-7 py-3.5 shadow-cta hover:bg-primary hover:-translate-y-0.5 active:scale-95 transition-all duration-200"
-                    type="submit">
+                    type="submit"
+                    onclick="
+                      gtag('event', 'contact_form_submit', {
+                        event_category: 'Contact Page',
+                        event_label: 'Contact Form Submission',
+                      })
+                    ">
                     <span>Send Message →</span>
                   </button>
                   <span
@@ -693,9 +699,15 @@
                 </p>
                 <a
                   class="mt-6 w-full inline-flex items-center justify-center gap-2 rounded-full bg-accent-teal text-on-primary font-label-lg text-label-lg px-6 py-3.5 hover:opacity-95 hover:-translate-y-0.5 active:scale-95 transition-all duration-200"
-                  href="https://wa.me/918041238900"
+                  href="https://wa.me/+919739932329"
                   rel="noopener noreferrer"
-                  target="_blank">
+                  target="_blank"
+                  onclick="
+                    gtag('event', 'whatsapp_click', {
+                      event_category: 'Contact Page',
+                      event_label: 'WhatsApp Chat Click',
+                    })
+                  ">
                   <span class="material-symbols-outlined text-[20px]"
                     >chat</span
                   >
@@ -799,20 +811,46 @@
                   class="inline-flex items-center justify-center gap-2 rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface font-label-lg text-label-lg px-6 py-3 hover:border-primary-container hover:text-primary transition-colors"
                   href="https://maps.google.com/?q=Indiranagar+100+Feet+Road+Bangalore+560038"
                   rel="noopener noreferrer"
-                  target="_blank">
+                  target="_blank"
+                  onclick="
+                    gtag('event', 'directions_click', {
+                      event_category: 'Contact Page',
+                      event_label: 'Get Directions Click',
+                    })
+                  ">
                   <span>Get Directions →</span>
                 </a>
               </div>
             </div>
             <!-- Stylized Map Card -->
-            <div
-              class="lg:col-span-7 relative min-h-[320px] lg:min-h-[380px] bg-surface-container-low">
-              <img
+            <div class="w-full h-full lg:col-span-7 relative">
+              <iframe
+                title="google map"
+                name="google-map"
+                class="gmap_iframe w-full h-full"
+                width="100%"
+                height="100%"
+                frameborder="0"
+                scrolling="no"
+                marginheight="0"
+                marginwidth="0"
+                style="border: 0px"
+                allowfullscreen=""
+                loading="lazy"
+                onclick="
+                  gtag('event', 'map_click', {
+                    event_category: 'Contact Page',
+                    event_label: 'Google Map Click',
+                  })
+                "
+                referrerpolicy="no-referrer-when-downgrade"
+                src="https://maps.google.com/maps?width=600&amp;height=400&amp;hl=en&amp;q=Indiranagar+100+Feet+Road+Bangalore+560038&amp;t=k&amp;z=14&amp;ie=UTF8&amp;iwloc=B&amp;output=embed"></iframe>
+              <!-- <img
                 alt="vector-map"
                 class="w-full h-full object-cover"
                 data-alt="A clean, modern minimalist vector-style city map of Indiranagar 100 Feet Road in Bangalore, India. Soft pastel lavender-white background, crisp light grey street grid lines, subtle teal park accents, and a prominent indigo and warm orange location pin marking Sunrisers Digital Hub. High-key editorial light-mode aesthetic."
                 data-location="Indiranagar, Bangalore, India"
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuA7eLzB1M1XjrFWecFKzA2s6rn8dyI8vXWLUGYjJi0famc2EMaJuwJmO3clKQNTKHsZFZzelVGSwdXH2zcD_MW6_HE-sjEP5yFoxSFjvU904iEq25n-0gMT-p_NtxXoFEM67uZHmkh0tyS6iY7Rp-dC55AuX6RoYYBcXBFJ0XarkJ5FqgXJPvmSp5ac9moIcb6EqcsfhMK3z_ajtPbM9uJBGFWES76CnvKbvvFlZvtA" />
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuA7eLzB1M1XjrFWecFKzA2s6rn8dyI8vXWLUGYjJi0famc2EMaJuwJmO3clKQNTKHsZFZzelVGSwdXH2zcD_MW6_HE-sjEP5yFoxSFjvU904iEq25n-0gMT-p_NtxXoFEM67uZHmkh0tyS6iY7Rp-dC55AuX6RoYYBcXBFJ0XarkJ5FqgXJPvmSp5ac9moIcb6EqcsfhMK3z_ajtPbM9uJBGFWES76CnvKbvvFlZvtA" /> -->
               <div
                 class="absolute bottom-4 left-4 right-4 sm:right-auto bg-surface-container-lowest/95 backdrop-blur-md border border-outline-variant rounded-xl px-4 py-3 shadow-sm flex items-center gap-3">
                 <span
