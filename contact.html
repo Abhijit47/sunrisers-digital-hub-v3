@@ -550,6 +550,14 @@
                 </p>
               </div>
               <form class="space-y-5" id="agency-contact-form" novalidate="">
+                <input
+                  type="hidden"
+                  name="access_key"
+                  value="52274e57-4396-497e-ad1f-4dea0959b395" />
+                <input
+                  type="hidden"
+                  name="subject"
+                  value="New Contact Form Submission from Sunrisers Digital Hub Website" />
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
                   <div>
                     <label
@@ -1131,7 +1139,7 @@
       </div>
     </footer>
     <!-- Interactive Scripts -->
-    <script>
+    <script type="text/javascript">
       // Mobile Menu Toggle
       const mobileMenuBtn = document.getElementById('mobile-menu-btn');
       const mobileMenu = document.getElementById('mobile-menu');
@@ -1162,17 +1170,58 @@
       // Contact Form Submission Feedback
       const contactForm = document.getElementById('agency-contact-form');
       const formFeedback = document.getElementById('form-feedback');
-      if (contactForm && formFeedback) {
-        contactForm.addEventListener('submit', (e) => {
-          e.preventDefault();
-          if (!contactForm.checkValidity()) {
-            contactForm.reportValidity();
-            return;
-          }
-          formFeedback.classList.remove('hidden');
-          contactForm.reset();
-        });
-      }
+
+      contactForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        const formData = new FormData(form);
+        const object = Object.fromEntries(formData);
+        const json = JSON.stringify(object);
+        formFeedback.classList.remove('hidden');
+        formFeedback.innerHTML = 'Please wait...';
+
+        fetch('https://api.web3forms.com/submit', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            Accept: 'application/json',
+          },
+          body: json,
+        })
+          .then(async (response) => {
+            let json = await response.json();
+            if (response.status == 200) {
+              formFeedback.classList.remove('hidden');
+              formFeedback.innerHTML = json.message;
+            } else {
+              console.log(response);
+              formFeedback.classList.remove('hidden');
+              formFeedback.innerHTML = json.message;
+            }
+          })
+          .catch((error) => {
+            console.log(error);
+            formFeedback.classList.remove('hidden');
+            formFeedback.innerHTML = 'Something went wrong!';
+          })
+          .then(function () {
+            form.reset();
+            setTimeout(() => {
+              formFeedback.style.display = 'none';
+            }, 3000);
+          });
+      });
+
+      // if (contactForm && formFeedback) {
+      //   contactForm.addEventListener('submit', (e) => {
+      //     e.preventDefault();
+      //     if (!contactForm.checkValidity()) {
+      //       contactForm.reportValidity();
+      //       return;
+      //     }
+      //     formFeedback.classList.remove('hidden');
+      //     contactForm.reset();
+      //   });
+      // }
     </script>
   </body>
 </html>

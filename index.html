@@ -2021,6 +2021,14 @@
               <form
                 class="bg-surface-container-lowest border border-outline-variant rounded-xl p-8 ambient-shadow space-y-5"
                 id="contact-form">
+                <input
+                  type="hidden"
+                  name="access_key"
+                  value="52274e57-4396-497e-ad1f-4dea0959b395" />
+                <input
+                  type="hidden"
+                  name="subject"
+                  value="New Contact Form Submission from Sunrisers Digital Hub Website" />
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
                   <div>
                     <label
@@ -2100,11 +2108,14 @@
                     >send</span
                   >
                 </button>
-                <p
+                <!-- <p
                   class="hidden font-body-md text-body-md text-accent-teal pt-2"
                   id="form-status">
                   Thank you! Our Bangalore strategy team will reach out shortly.
-                </p>
+                </p> -->
+                <div
+                  id="form-status"
+                  class="hidden font-body-md text-body-md text-accent-teal pt-2"></div>
               </form>
             </div>
           </div>
@@ -2324,7 +2335,7 @@
         </div>
       </div>
     </footer>
-    <script>
+    <script type="text/javascript">
       // Interactive Growth Overview Dashboard Tabs
       const phaseData = {
         discover: {
@@ -2408,13 +2419,56 @@
       });
 
       // Contact Form Submission Feedback
-      document
+      const form = document.getElementById('contact-form');
+      const result = document.getElementById('form-status');
+
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        const formData = new FormData(form);
+        const object = Object.fromEntries(formData);
+        const json = JSON.stringify(object);
+        result.classList.remove('hidden');
+        result.innerHTML = 'Please wait...';
+
+        fetch('https://api.web3forms.com/submit', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            Accept: 'application/json',
+          },
+          body: json,
+        })
+          .then(async (response) => {
+            let json = await response.json();
+            if (response.status == 200) {
+              result.classList.remove('hidden');
+              result.innerHTML = json.message;
+            } else {
+              console.log(response);
+              result.classList.remove('hidden');
+              result.innerHTML = json.message;
+            }
+          })
+          .catch((error) => {
+            console.log(error);
+            result.classList.remove('hidden');
+            result.innerHTML = 'Something went wrong!';
+          })
+          .then(function () {
+            form.reset();
+            setTimeout(() => {
+              result.style.display = 'none';
+            }, 3000);
+          });
+      });
+    </script>
+  </body>
+</html>
+
+<!-- document
         .getElementById('contact-form')
         .addEventListener('submit', (e) => {
           e.preventDefault();
           document.getElementById('form-status').classList.remove('hidden');
           e.target.reset();
-        });
-    </script>
-  </body>
-</html>
+        }); -->
