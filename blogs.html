@@ -1,0 +1,1181 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Blog &amp; Insights | Sunrisers Digital Hub</title>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&amp;family=Manrope:wght@400..800&amp;display=swap"
+      rel="stylesheet" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              'on-tertiary-fixed': '#351000',
+              'secondary-fixed-dim': '#ffb690',
+              'tertiary-fixed-dim': '#ffb695',
+              'primary-container': '#4f46e5',
+              'surface-variant': '#dae2fd',
+              'tertiary-fixed': '#ffdbcc',
+              'on-primary-fixed-variant': '#3323cc',
+              'surface-container-low': '#f2f3ff',
+              'on-primary-fixed': '#0f0069',
+              'accent-teal': '#168F8A',
+              'surface-container-high': '#e2e7ff',
+              secondary: '#9d4300',
+              'tertiary-container': '#a44100',
+              primary: '#3525cd',
+              'on-secondary': '#ffffff',
+              'on-tertiary-container': '#ffd2be',
+              'on-background': '#131b2e',
+              'on-surface': '#131b2e',
+              'inverse-on-surface': '#eef0ff',
+              'surface-tint': '#4d44e3',
+              'on-tertiary-fixed-variant': '#7b2f00',
+              'on-secondary-fixed-variant': '#783200',
+              'accent-blue': '#287FBD',
+              'on-error': '#ffffff',
+              'on-primary': '#ffffff',
+              'inverse-primary': '#c3c0ff',
+              error: '#ba1a1a',
+              'on-secondary-container': '#5c2400',
+              'surface-container-highest': '#dae2fd',
+              'surface-pale': '#F8FAFC',
+              'error-container': '#ffdad6',
+              'outline-variant': '#c7c4d8',
+              'surface-bright': '#faf8ff',
+              'primary-fixed-dim': '#c3c0ff',
+              'secondary-fixed': '#ffdbca',
+              'on-secondary-fixed': '#341100',
+              'on-tertiary': '#ffffff',
+              outline: '#777587',
+              'inverse-surface': '#283044',
+              'surface-dim': '#d2d9f4',
+              'surface-container': '#eaedff',
+              surface: '#faf8ff',
+              'on-error-container': '#93000a',
+              tertiary: '#7e3000',
+              background: '#faf8ff',
+              'on-surface-variant': '#464555',
+              'primary-fixed': '#e2dfff',
+              'on-primary-container': '#dad7ff',
+              'secondary-container': '#fd761a',
+              'surface-container-lowest': '#ffffff',
+            },
+            borderRadius: {
+              DEFAULT: '0.25rem',
+              lg: '0.5rem',
+              xl: '0.75rem',
+              full: '9999px',
+            },
+            spacing: {
+              'space-sm': '0.5rem',
+              'space-xl': '2.5rem',
+              margin: '1.5rem',
+              'space-md': '1rem',
+              'space-lg': '1.5rem',
+              'space-xs': '0.25rem',
+              gutter: '1.25rem',
+            },
+            fontFamily: {
+              'headline-lg': ['Manrope'],
+              'body-md': ['DM Sans'],
+              'label-sm': ['DM Sans'],
+              'display-lg-mobile': ['Manrope'],
+              'label-md': ['DM Sans'],
+              'headline-md': ['Manrope'],
+              'body-lg': ['DM Sans'],
+              'display-lg': ['Manrope'],
+              'label-lg': ['DM Sans'],
+              'headline-sm': ['Manrope'],
+              'headline-lg-mobile': ['Manrope'],
+            },
+            fontSize: {
+              'headline-lg': [
+                '48px',
+                {
+                  lineHeight: '56px',
+                  letterSpacing: '-0.035em',
+                  fontWeight: '800',
+                },
+              ],
+              'body-md': ['16px', { lineHeight: '26px', fontWeight: '400' }],
+              'label-sm': [
+                '11px',
+                {
+                  lineHeight: '14px',
+                  letterSpacing: '0.1em',
+                  fontWeight: '800',
+                },
+              ],
+              'display-lg-mobile': [
+                '44px',
+                {
+                  lineHeight: '50px',
+                  letterSpacing: '-0.035em',
+                  fontWeight: '800',
+                },
+              ],
+              'label-md': [
+                '13px',
+                {
+                  lineHeight: '18px',
+                  letterSpacing: '0.1em',
+                  fontWeight: '800',
+                },
+              ],
+              'headline-md': [
+                '28px',
+                {
+                  lineHeight: '34px',
+                  letterSpacing: '-0.03em',
+                  fontWeight: '800',
+                },
+              ],
+              'body-lg': ['18px', { lineHeight: '29px', fontWeight: '400' }],
+              'display-lg': [
+                '72px',
+                {
+                  lineHeight: '80px',
+                  letterSpacing: '-0.035em',
+                  fontWeight: '800',
+                },
+              ],
+              'label-lg': ['15px', { lineHeight: '20px', fontWeight: '700' }],
+              'headline-sm': [
+                '20px',
+                {
+                  lineHeight: '26px',
+                  letterSpacing: '-0.025em',
+                  fontWeight: '800',
+                },
+              ],
+              'headline-lg-mobile': [
+                '32px',
+                {
+                  lineHeight: '38px',
+                  letterSpacing: '-0.035em',
+                  fontWeight: '800',
+                },
+              ],
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body
+    class="bg-background text-on-background font-body-md text-body-md antialiased selection:bg-primary-fixed selection:text-on-primary-fixed">
+    <!-- 1. Sticky Top Navigation Bar -->
+    <header
+      class="sticky top-0 z-50 w-full bg-surface-container-lowest/90 backdrop-blur-md border-b border-outline-variant shadow-sm">
+      <div
+        class="w-full max-w-7xl mx-auto px-margin flex items-center justify-between py-4">
+        <a class="flex items-center shrink-0 focus:outline-none" href="#top">
+          <img
+            alt="Sunrisers Digital Hub"
+            class="h-14 w-auto object-contain"
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuByXRAZ2a-D_N7c-e027yvEDcbZm-3tPShgA4NdzXDzQgxny3FkEGDO2k5dLzhHoaEQStd-kKYH-LhF4LlQA0sJ7a3GAOXltxgxh_JbpFpF09sUuU6oTszFFcorqq8Ex8lWxvBfCMJTv_X5ZNyQgK7LkZ4sQ0OQ8fGGWR-h4RycX8nS0zyeEOSy-N2FkJACxoI7Ro9lZgKiV8WRupjqQvFfKuCPSA880VGs2eMiJdg6CBhaRFXb-KZr7g" />
+        </a>
+        <nav
+          aria-label="Primary Navigation"
+          class="hidden lg:flex items-center gap-7">
+          <a
+            class="text-on-surface-variant font-label-lg text-label-lg hover:text-primary transition-colors duration-200"
+            href="/index.html"
+            >Home</a
+          >
+          <a
+            class="text-on-surface-variant font-label-lg text-label-lg hover:text-primary transition-colors duration-200"
+            href="/about.html"
+            >About</a
+          >
+          <a
+            class="text-on-surface-variant font-label-lg text-label-lg hover:text-primary transition-colors duration-200"
+            href="#"
+            >Services</a
+          >
+          <a
+            class="text-on-surface-variant font-label-lg text-label-lg hover:text-primary transition-colors duration-200"
+            href="#"
+            >Why Us</a
+          >
+          <a
+            class="text-on-surface-variant font-label-lg text-label-lg hover:text-primary transition-colors duration-200"
+            href="#"
+            >Portfolio</a
+          >
+          <a
+            aria-current="page"
+            class="text-primary font-label-lg text-label-lg transition-colors duration-200"
+            href="/blogs.html"
+            >Blogs</a
+          >
+          <a
+            class="text-on-surface-variant font-label-lg text-label-lg hover:text-primary transition-colors duration-200"
+            href="/contact.html"
+            >Contact</a
+          >
+        </nav>
+        <div class="flex items-center gap-3">
+          <a
+            class="hidden sm:inline-flex items-center justify-center rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg px-5 py-3 shadow-md hover:bg-primary hover:-translate-y-0.5 active:scale-95 transition-all duration-200"
+            href="#newsletter">
+            Get a Free Consultation
+          </a>
+          <button
+            aria-label="Toggle Menu"
+            class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-xl border border-outline-variant text-on-surface hover:text-primary transition-colors"
+            id="mobile-menu-btn"
+            type="button">
+            <span class="material-symbols-outlined">menu</span>
+          </button>
+        </div>
+      </div>
+      <!-- Mobile Navigation Drawer -->
+      <div
+        class="hidden lg:hidden border-t border-outline-variant bg-surface-container-lowest px-margin py-4 space-y-3"
+        id="mobile-menu">
+        <div class="flex flex-col space-y-2.5">
+          <a
+            class="text-on-surface-variant font-label-lg text-label-lg py-1"
+            href="#"
+            >Home</a
+          >
+          <a
+            class="text-on-surface-variant font-label-lg text-label-lg py-1"
+            href="#"
+            >About</a
+          >
+          <a
+            class="text-on-surface-variant font-label-lg text-label-lg py-1"
+            href="#"
+            >Services</a
+          >
+          <a
+            class="text-on-surface-variant font-label-lg text-label-lg py-1"
+            href="#"
+            >Why Us</a
+          >
+          <a
+            class="text-on-surface-variant font-label-lg text-label-lg py-1"
+            href="#"
+            >Portfolio</a
+          >
+          <a class="text-primary font-label-lg text-label-lg py-1" href="#"
+            >Blog</a
+          >
+          <a
+            class="text-on-surface-variant font-label-lg text-label-lg py-1"
+            href="#"
+            >Contact</a
+          >
+        </div>
+        <a
+          class="inline-flex w-full items-center justify-center rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg px-5 py-3"
+          href="#newsletter">
+          Get a Free Consultation
+        </a>
+      </div>
+    </header>
+    <main>
+      <!-- 2. Blog Hero & Filter Header -->
+      <section
+        class="relative overflow-hidden bg-surface-container-low/70 border-b border-outline-variant/60 pt-14 pb-12 md:pt-20 md:pb-16">
+        <div class="max-w-7xl mx-auto px-margin">
+          <div
+            class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+            <div class="lg:col-span-6 max-w-3xl">
+              <span
+                class="inline-flex items-center gap-2 rounded-full bg-primary-fixed text-primary font-label-sm text-label-sm uppercase px-3.5 py-1.5 mb-5"
+                ><span
+                  class="w-1.5 h-1.5 rounded-full bg-primary-container"></span
+                >OUR BLOG &amp; INSIGHTS</span
+              >
+              <h1
+                class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface mb-5">
+                Insights, Strategies &amp; Digital Growth Guides
+              </h1>
+              <p
+                class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
+                Practical playbooks on performance marketing, AI-era SEO,
+                high-converting web design, and scalable lead generation—written
+                by our Bangalore growth strategists.
+              </p>
+            </div>
+            <div class="lg:col-span-6">
+              <img
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuALWt0SmQxhKw8H3tBhxbuPTvVC5ZP4IvdQPBRn-YnOQwzn5ODaMhWZ4ZcXyAK8haAsf2HYlUQbWBMZgYaIPSqg4eEb3Gex3uzNt6yRryUQZ-IVs63WDUtNvAJ-BCU4jyBk2jPF-8AvYRlkVM20xZtkT6TbiH-pNCytoFEHvoMPytaVPkNs-wTJaTdQZfugC_foiGViDs9pmDgfx9KhR0co8ko6XUWnzS7WmLNCYrlc"
+                alt="Clean modern editorial bento collage for a digital marketing agency blog hero banner, featuring a sleek laptop displaying SEO analytics charts, a team of strategists collaborating in a bright modern Bangalore office, and subtle floating indigo (#4f46e5) and soft lavender UI cards, crisp professional photography, bright airy lighting, white background"
+                class="w-full h-auto rounded-2xl shadow-lg object-cover" />
+            </div>
+          </div>
+          <!-- Search & Category Filter Bar -->
+          <div
+            class="mt-10 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-5">
+            <!-- Category Filter Pills -->
+            <div
+              aria-label="Filter articles by category"
+              class="flex flex-wrap items-center gap-2.5"
+              id="category-filters"
+              role="group">
+              <button
+                class="filter-pill rounded-full px-4 py-2 font-label-lg text-label-lg bg-primary-container text-on-primary shadow-sm transition-all duration-200"
+                data-category="all"
+                type="button">
+                All
+              </button>
+              <button
+                class="filter-pill rounded-full px-4 py-2 font-label-lg text-label-lg bg-surface-container-lowest text-on-surface-variant border border-outline-variant hover:border-primary hover:text-primary transition-all duration-200"
+                data-category="Digital Marketing"
+                type="button">
+                Digital Marketing
+              </button>
+              <button
+                class="filter-pill rounded-full px-4 py-2 font-label-lg text-label-lg bg-surface-container-lowest text-on-surface-variant border border-outline-variant hover:border-primary hover:text-primary transition-all duration-200"
+                data-category="SEO &amp; AI Search"
+                type="button">
+                SEO &amp; AI Search
+              </button>
+              <button
+                class="filter-pill rounded-full px-4 py-2 font-label-lg text-label-lg bg-surface-container-lowest text-on-surface-variant border border-outline-variant hover:border-primary hover:text-primary transition-all duration-200"
+                data-category="Paid Ads"
+                type="button">
+                Paid Ads
+              </button>
+              <button
+                class="filter-pill rounded-full px-4 py-2 font-label-lg text-label-lg bg-surface-container-lowest text-on-surface-variant border border-outline-variant hover:border-primary hover:text-primary transition-all duration-200"
+                data-category="Web Design"
+                type="button">
+                Web Design
+              </button>
+              <button
+                class="filter-pill rounded-full px-4 py-2 font-label-lg text-label-lg bg-surface-container-lowest text-on-surface-variant border border-outline-variant hover:border-primary hover:text-primary transition-all duration-200"
+                data-category="Lead Generation"
+                type="button">
+                Lead Generation
+              </button>
+            </div>
+            <!-- Search Input -->
+            <div class="relative w-full lg:w-80 shrink-0">
+              <span
+                class="material-symbols-outlined absolute left-3.5 top-1/2 -translate-y-1/2 text-on-surface-variant text-[20px]"
+                >search</span
+              >
+              <input
+                class="w-full rounded-xl bg-surface-container-lowest border border-outline-variant pl-11 pr-4 py-2.5 font-body-md text-body-md text-on-surface placeholder:text-outline focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all"
+                id="blog-search"
+                placeholder="Search articles, topics..."
+                type="search" />
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- 3. Featured Article Card -->
+      <section class="py-12 md:py-16">
+        <div class="max-w-7xl mx-auto px-margin">
+          <article
+            class="group grid grid-cols-1 lg:grid-cols-12 bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
+            <div
+              class="lg:col-span-6 relative min-h-[280px] lg:min-h-[380px] overflow-hidden bg-surface-container">
+              <img
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                alt="Editorial photograph"
+                data-alt="Editorial photograph of a modern digital marketing strategy team collaborating around a sleek glass conference table in a sunlit Bangalore office, reviewing analytics dashboards on a large display. Crisp natural daylight, minimalist architectural interior, subtle indigo and cool slate color palette, shallow depth of field, high-craft corporate photography."
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuD2PpdlSNaU-xm8l7QAHPOQu6-_d8wKC1ew7jvRTzN_Qq5RAGYp0eg9RwwE26gA8LLWPdn-3lcJmQZ07Wtz3m4eYTeaAA9H5rOj0DzHi3ItznovEUmZxBRjulq7BMrmeRKeUxoT6DSmTB5rnbPS8aBontvw20Mi8mAY_5mZR0QxVBASDnJo6_2oKp4lABJxlE6pTC29Ue2AgAxnxICZKb8zkxeC-M7rO2dZzqid7YcD" />
+              <div class="absolute top-4 left-4 flex items-center gap-2">
+                <span
+                  class="rounded-full bg-primary-container text-on-primary font-label-sm text-label-sm uppercase px-3 py-1 shadow-sm">
+                  FEATURED
+                </span>
+              </div>
+            </div>
+            <div class="lg:col-span-6 p-7 md:p-10 flex flex-col justify-center">
+              <div class="flex flex-wrap items-center gap-3 mb-4">
+                <span
+                  class="rounded-full bg-primary-fixed text-primary font-label-sm text-label-sm uppercase px-3 py-1">
+                  SEO &amp; AI Search
+                </span>
+                <span
+                  class="font-body-md text-body-md text-on-surface-variant flex items-center gap-1.5">
+                  <span class="material-symbols-outlined text-[16px]"
+                    >calendar_today</span
+                  >
+                  May 14, 2025
+                </span>
+                <span class="text-outline-variant">•</span>
+                <span class="font-body-md text-body-md text-on-surface-variant"
+                  >7 min read</span
+                >
+              </div>
+              <h2
+                class="font-headline-md text-headline-md text-on-surface mb-4 group-hover:text-primary transition-colors">
+                The 2025 Blueprint for AI Search &amp; Generative Engine
+                Optimization (GEO)
+              </h2>
+              <p class="font-body-md text-body-md text-on-surface-variant mb-6">
+                Search behavior is shifting from ten blue links to synthesized
+                AI answers. Learn how B2B brands in India are structuring entity
+                authority, schema, and original research to win citations in
+                ChatGPT, Perplexity, and Google AI Overviews.
+              </p>
+              <div
+                class="flex items-center justify-between pt-4 border-t border-outline-variant/60">
+                <div class="flex items-center gap-3">
+                  <div
+                    class="w-9 h-9 rounded-full bg-surface-container-high text-primary font-label-lg text-label-lg flex items-center justify-center">
+                    AK
+                  </div>
+                  <div>
+                    <p class="font-label-lg text-label-lg text-on-surface">
+                      Ananya Krishnan
+                    </p>
+                    <p
+                      class="font-label-sm text-label-sm text-on-surface-variant uppercase">
+                      Head of Search Strategy
+                    </p>
+                  </div>
+                </div>
+                <a
+                  class="inline-flex items-center gap-1.5 font-label-lg text-label-lg text-primary hover:gap-2.5 transition-all"
+                  href="/blogs/the-2025-blueprint-for-ai-search-andamp-generative-engine-optimization-geo.html">
+                  Read Article <span aria-hidden="true">→</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+      <!-- 4. Latest Articles Grid -->
+      <section class="pb-16 md:pb-20">
+        <div class="max-w-7xl mx-auto px-margin">
+          <div class="flex items-end justify-between mb-8">
+            <div>
+              <h2 class="font-headline-md text-headline-md text-on-surface">
+                Latest Articles
+              </h2>
+              <p class="font-body-md text-body-md text-on-surface-variant mt-1">
+                Actionable guides and frameworks from our growth team.
+              </p>
+            </div>
+            <span
+              class="font-label-md text-label-md text-on-surface-variant uppercase hidden sm:inline-block"
+              id="results-count"
+              >Showing 6 articles</span
+            >
+          </div>
+          <div
+            class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"
+            id="articles-grid">
+            <!-- Card 1: AI SEO & GEO -->
+            <article
+              class="article-card group flex flex-col bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300"
+              data-category="SEO &amp; AI Search">
+              <div class="relative h-52 overflow-hidden bg-surface-container">
+                <img
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  alt="blog-post-1"
+                  data-alt="A modern Bangalore digital marketing strategy team collaborating around a sleek glass conference table in a bright, sunlit glass-walled office. Four diverse professionals in smart-casual attire review AI search analytics dashboards on a large display and laptops. The aesthetic is crisp, editorial, and contemporary light-mode, featuring soft lavender-white daylight, clean architectural lines, and subtle indigo and warm coral accents."
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuBbm9OCrXnr3teqBNGe93exs28qwSxKzce_4UZthlTy09NNnMceKx5YBmLGW63TmBzi4NLC9-svpjN1uXzpwM_jzFAT0W0SVHpWtKhQWl2QdH5B0dXuVlbV_SPCuScUVP_KnuW5S0V3JgraW_eon1Ng6GpYcmsvcdEGnNqFY2fQz53BhO9qwU1atc9KHdhw-oprtrtbGexuWC3ZTNiOv62lck7WxBlIRKYlpdCYF4zf" />
+              </div>
+              <div class="p-6 flex flex-col flex-1">
+                <div class="flex items-center justify-between gap-2 mb-3">
+                  <span
+                    class="rounded-full bg-primary-fixed text-primary font-label-sm text-label-sm uppercase px-3 py-1"
+                    >SEO &amp; AI Search</span
+                  >
+                  <span
+                    class="font-body-md text-body-md text-on-surface-variant text-sm"
+                    >5 min read</span
+                  >
+                </div>
+                <h3
+                  class="font-headline-sm text-headline-sm text-on-surface mb-2.5 group-hover:text-primary transition-colors">
+                  The 2025 Blueprint for AI Search &amp; Generative Engine
+                  Optimization (GEO)
+                </h3>
+                <p
+                  class="font-body-md text-body-md text-on-surface-variant mb-5 flex-1">
+                  A practical checklist for formatting pillar pages, FAQ blocks,
+                  and structured data so AI engines cite your brand first.
+                </p>
+                <div
+                  class="flex items-center justify-between pt-4 border-t border-outline-variant/60">
+                  <span
+                    class="font-body-md text-body-md text-on-surface-variant"
+                    >May 08, 2025</span
+                  >
+                  <a
+                    class="inline-flex items-center gap-1 font-label-lg text-label-lg text-primary hover:gap-2 transition-all"
+                    href="/blogs/the-2025-blueprint-for-ai-search-andamp-generative-engine-optimization-geo.html">
+                    Read More <span aria-hidden="true">→</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+            <!-- Card 2: Google Ads ROI -->
+            <article
+              class="article-card group flex flex-col bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300"
+              data-category="Paid Ads">
+              <div class="relative h-52 overflow-hidden bg-surface-container">
+                <img
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  data-alt="A modern Bangalore digital marketing strategy team collaborating around a sleek glass conference table in a bright, sunlit glass-walled office. Four diverse professionals in smart-casual attire review AI search analytics dashboards on a large display and laptops. The aesthetic is crisp, editorial, and contemporary light-mode, featuring soft lavender-white daylight, clean architectural lines, and subtle indigo and warm coral accents."
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuCUn7uDYgMhkzTdPTHD4WYFfVldeILRyT2VBRvkSGyIzLBCsx8o3WcHTI2kO4uQHdeEEtoISKoQ_8neY2qlljB9yRSxX6D8Q059YWnQGpJvBeocGbuSSOWtKBI-WF2H0c6Li2IwqFs9k6uyHxn6OziXG5SQaXQCvyt1CWTWCQLjwyDewQ8dvDNcjmS90WyXJK7HRK3ELdVaBVSzqcVuFBG-R50X49gOvhGwiQoj4AMs"
+                  alt="Top Digital Marketing Trends in 2026: AI search analytics, short-form video, and conversational commerce" />
+              </div>
+              <div class="p-6 flex flex-col flex-1">
+                <div class="flex items-center justify-between gap-2 mb-3">
+                  <span
+                    class="rounded-full bg-primary-fixed text-primary font-label-sm text-label-sm uppercase px-3 py-1"
+                    >Paid Ads</span
+                  >
+                  <span
+                    class="font-body-md text-body-md text-on-surface-variant text-sm"
+                    >6 min read</span
+                  >
+                </div>
+                <h3
+                  class="font-headline-sm text-headline-sm text-on-surface mb-2.5 group-hover:text-primary transition-colors">
+                  Top Digital Marketing Trends in 2026: Strategies Every
+                  Business Should Know
+                </h3>
+                <p
+                  class="font-body-md text-body-md text-on-surface-variant mb-5 flex-1">
+                  Discover how negative keyword sculpting, offline conversion
+                  imports, and value-based bidding lifted client ROAS by 3.2x.
+                </p>
+                <div
+                  class="flex items-center justify-between pt-4 border-t border-outline-variant/60">
+                  <span
+                    class="font-body-md text-body-md text-on-surface-variant"
+                    >May 02, 2025</span
+                  >
+                  <a
+                    class="inline-flex items-center gap-1 font-label-lg text-label-lg text-primary hover:gap-2 transition-all"
+                    href="/blogs/top-digital-marketing-trends-in-2026-strategies-every-business-should-know.html">
+                    Read More <span aria-hidden="true">→</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+            <!-- Card 3: Conversion-Focused Web Design -->
+            <article
+              class="article-card group flex flex-col bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300"
+              data-category="Web Design">
+              <div class="relative h-52 overflow-hidden bg-surface-container">
+                <img
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  alt="AI Marketing for Small Businesses in 2026: AI marketing automation dashboards, social media content calendars, and campaign analytics"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuC0zlyyQAll-duRRVLWPqICx3p32aoGpQfp5oWmTor_r221zJsx0ufkmsCD9xZoFT8FRp57HcHjxz613s2YZx-HpizjkE8lcs4mBEou_Y517jM5p9_v0p3Acyp8ZTeFUn6uPSdPWN82pn6P5GWOWDIZTbQKslrwi09nvBO31Ivaud1-n9FX90wMFpDl1DctzVGhKfD5ZVm27z0_m2oPiyvRNp-9Ol04qwDe7LpV-R7O" />
+              </div>
+              <div class="p-6 flex flex-col flex-1">
+                <div class="flex items-center justify-between gap-2 mb-3">
+                  <span
+                    class="rounded-full bg-primary-fixed text-primary font-label-sm text-label-sm uppercase px-3 py-1"
+                    >Web Design</span
+                  >
+                  <span
+                    class="font-body-md text-body-md text-on-surface-variant text-sm"
+                    >8 min read</span
+                  >
+                </div>
+                <h3
+                  class="font-headline-sm text-headline-sm text-on-surface mb-2.5 group-hover:text-primary transition-colors">
+                  AI Marketing for Small Businesses: How Artificial Intelligence
+                  Can Help Your Business Grow in 2026
+                </h3>
+                <p
+                  class="font-body-md text-body-md text-on-surface-variant mb-5 flex-1">
+                  Why clarity beats cleverness—and how micro-copy, social proof
+                  placement, and sub-second load times double demo bookings.
+                </p>
+                <div
+                  class="flex items-center justify-between pt-4 border-t border-outline-variant/60">
+                  <span
+                    class="font-body-md text-body-md text-on-surface-variant"
+                    >Apr 26, 2025</span
+                  >
+                  <a
+                    class="inline-flex items-center gap-1 font-label-lg text-label-lg text-primary hover:gap-2 transition-all"
+                    href="/blogs/ai-marketing-for-small-businesses-how-artificial-intelligence-can-help-your-business-grow-in-2026.html">
+                    Read More <span aria-hidden="true">→</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+            <!-- Card 4: Local SEO in Bangalore -->
+            <!-- <article
+              class="article-card group flex flex-col bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300"
+              data-category="SEO &amp; AI Search">
+              <div class="relative h-52 overflow-hidden bg-surface-container">
+                <img
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  alt="Architectural photograph"
+                  data-alt="Architectural photograph of a modern glass-and-steel tech park in Bangalore, India at golden morning hour, surrounded by lush green trees and clear sky. Clean corporate editorial style with subtle cool indigo and warm sunlight tones."
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuCYzclLxXcvzHRxEOOhangMF5dIWSJfGsT_OHh6LgdHvuV45P3X_N_s1W7Nv-x5Al8mQtL5XPlxbICHwpJkxVbNBqmBzuLV4SJOSVMZhTW6zpIFNlhmEsGLI43k6wdsGEX5jvySqroJDPJ1N2mLLMCJ_5lxC_cghJgfYMM6lbp52Ca66KM-qrZVMYUafXcpVXEq-JV386uEj4FfXTCUkiq4Z_jeE0kkU-1cJwPh5AJy" />
+              </div>
+              <div class="p-6 flex flex-col flex-1">
+                <div class="flex items-center justify-between gap-2 mb-3">
+                  <span
+                    class="rounded-full bg-primary-fixed text-primary font-label-sm text-label-sm uppercase px-3 py-1"
+                    >SEO &amp; AI Search</span
+                  >
+                  <span
+                    class="font-body-md text-body-md text-on-surface-variant text-sm"
+                    >5 min read</span
+                  >
+                </div>
+                <h3
+                  class="font-headline-sm text-headline-sm text-on-surface mb-2.5 group-hover:text-primary transition-colors">
+                  Dominating Local SEO in Bangalore: A Playbook for Service
+                  Brands
+                </h3>
+                <p
+                  class="font-body-md text-body-md text-on-surface-variant mb-5 flex-1">
+                  From Google Business Profile optimization to hyper-local
+                  landing pages across Indiranagar, Koramangala, and Whitefield.
+                </p>
+                <div
+                  class="flex items-center justify-between pt-4 border-t border-outline-variant/60">
+                  <span
+                    class="font-body-md text-body-md text-on-surface-variant"
+                    >Apr 19, 2025</span
+                  >
+                  <a
+                    class="inline-flex items-center gap-1 font-label-lg text-label-lg text-primary hover:gap-2 transition-all"
+                    href="#">
+                    Read More <span aria-hidden="true">→</span>
+                  </a>
+                </div>
+              </div>
+            </article> -->
+            <!-- Card 5: B2B Lead Generation -->
+            <!-- <article
+              class="article-card group flex flex-col bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300"
+              data-category="Lead Generation">
+              <div class="relative h-52 overflow-hidden bg-surface-container">
+                <img
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  alt="Two B2B growth strategists"
+                  data-alt="Two B2B growth strategists reviewing a customer journey funnel diagram on a digital tablet in a bright minimalist meeting room. Crisp natural lighting, clean white and indigo visual palette, authentic modern agency photography."
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuCV9Bta2jT2tGsirdBmRha5vrBNLwmFZ9AJjZ4xznOsrAoHYQ0FH3qAx1lJG8PVfNO8JQpKrvz9Y1KuSqf3P579MD9tIfCS1BXMUVFH0ABQoWL9PYlk7QLyPncLtz68BIZY5jgSTk4mIIwHAShbLXs4OtaPQ3gPvIukvDCA1WGcV7_SYouq27_UXhHUIgVFQYFS-IxPDMsBgdP6xnZ2iyNnz-n7di9qJ_R0DZ9fqNIW" />
+              </div>
+              <div class="p-6 flex flex-col flex-1">
+                <div class="flex items-center justify-between gap-2 mb-3">
+                  <span
+                    class="rounded-full bg-primary-fixed text-primary font-label-sm text-label-sm uppercase px-3 py-1"
+                    >Lead Generation</span
+                  >
+                  <span
+                    class="font-body-md text-body-md text-on-surface-variant text-sm"
+                    >7 min read</span
+                  >
+                </div>
+                <h3
+                  class="font-headline-sm text-headline-sm text-on-surface mb-2.5 group-hover:text-primary transition-colors">
+                  Building a Predictable B2B Lead Generation Engine Without Cold
+                  Spam
+                </h3>
+                <p
+                  class="font-body-md text-body-md text-on-surface-variant mb-5 flex-1">
+                  How to combine LinkedIn thought leadership, high-intent lead
+                  magnets, and automated email nurturing to fill your sales
+                  pipeline.
+                </p>
+                <div
+                  class="flex items-center justify-between pt-4 border-t border-outline-variant/60">
+                  <span
+                    class="font-body-md text-body-md text-on-surface-variant"
+                    >Apr 11, 2025</span
+                  >
+                  <a
+                    class="inline-flex items-center gap-1 font-label-lg text-label-lg text-primary hover:gap-2 transition-all"
+                    href="#">
+                    Read More <span aria-hidden="true">→</span>
+                  </a>
+                </div>
+              </div>
+            </article> -->
+            <!-- Card 6: Social Media Strategy -->
+            <!-- <article
+              class="article-card group flex flex-col bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300"
+              data-category="Digital Marketing">
+              <div class="relative h-52 overflow-hidden bg-surface-container">
+                <img
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  alt="Creative content strategist"
+                  data-alt="Creative content strategist filming a short-form brand video with a sleek mirrorless camera on a tripod in a bright, minimalist studio with softbox lighting. Clean modern aesthetic, subtle indigo and cool slate accents."
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuCH3WpYdbRjot7GEVsXlWjG9DzFObi7AaQBswNDiVTkHi8GFFni7Ep_YDhM0gSdekfNPd-Z8fUfgg1mi5iW4Sk8Hcp9LhQsJOJwMdM3_yLqsFN7axSUTwEejEm7YGTJ-VcPAQIPgXUG049WcufA5ysJcmnAWPfuYHLPijOShljs90jEOejGCPGNtiX77SOVOiiLiUatvDOPMEC0oX16N1mppufNIJr4bP0m6lDfHhoh" />
+              </div>
+              <div class="p-6 flex flex-col flex-1">
+                <div class="flex items-center justify-between gap-2 mb-3">
+                  <span
+                    class="rounded-full bg-primary-fixed text-primary font-label-sm text-label-sm uppercase px-3 py-1"
+                    >Digital Marketing</span
+                  >
+                  <span
+                    class="font-body-md text-body-md text-on-surface-variant text-sm"
+                    >6 min read</span
+                  >
+                </div>
+                <h3
+                  class="font-headline-sm text-headline-sm text-on-surface mb-2.5 group-hover:text-primary transition-colors">
+                  Organic Social Media Strategy: Turning Founder Stories Into
+                  Pipeline
+                </h3>
+                <p
+                  class="font-body-md text-body-md text-on-surface-variant mb-5 flex-1">
+                  A repeatable weekly content framework for LinkedIn and
+                  Instagram that builds trust, authority, and inbound inquiries.
+                </p>
+                <div
+                  class="flex items-center justify-between pt-4 border-t border-outline-variant/60">
+                  <span
+                    class="font-body-md text-body-md text-on-surface-variant"
+                    >Apr 04, 2025</span
+                  >
+                  <a
+                    class="inline-flex items-center gap-1 font-label-lg text-label-lg text-primary hover:gap-2 transition-all"
+                    href="#">
+                    Read More <span aria-hidden="true">→</span>
+                  </a>
+                </div>
+              </div>
+            </article> -->
+          </div>
+          <!-- Empty State (hidden by default) -->
+          <div
+            class="hidden text-center py-16 bg-surface-container-lowest border border-outline-variant rounded-xl mt-6"
+            id="empty-state">
+            <span
+              class="material-symbols-outlined text-[40px] text-outline mb-3"
+              >article</span
+            >
+            <h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">
+              No matching articles found
+            </h3>
+            <p class="font-body-md text-body-md text-on-surface-variant mb-5">
+              Try clearing your search or selecting a different category.
+            </p>
+            <button
+              class="rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg px-5 py-2.5"
+              id="reset-filters-btn"
+              type="button">
+              Reset Filters
+            </button>
+          </div>
+          <!-- 5. Pagination -->
+          <!-- <nav
+            aria-label="Blog Pagination"
+            class="mt-12 flex items-center justify-center gap-2">
+            <button
+              aria-current="page"
+              class="w-10 h-10 rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg shadow-sm flex items-center justify-center"
+              type="button">
+              1
+            </button>
+            <button
+              class="w-10 h-10 rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface-variant font-label-lg text-label-lg hover:border-primary hover:text-primary transition-colors flex items-center justify-center"
+              type="button">
+              2
+            </button>
+            <button
+              class="w-10 h-10 rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface-variant font-label-lg text-label-lg hover:border-primary hover:text-primary transition-colors flex items-center justify-center"
+              type="button">
+              3
+            </button>
+            <button
+              class="inline-flex items-center gap-1.5 px-4 h-10 rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface font-label-lg text-label-lg hover:border-primary hover:text-primary transition-colors"
+              type="button">
+              Next <span aria-hidden="true">→</span>
+            </button>
+          </nav> -->
+        </div>
+      </section>
+      <!-- 6. Newsletter CTA Banner -->
+      <section class="pb-16 md:pb-24" id="newsletter">
+        <div class="max-w-7xl mx-auto px-margin">
+          <div
+            class="relative overflow-hidden rounded-xl bg-inverse-surface text-inverse-on-surface p-8 md:p-14 shadow-xl">
+            <div
+              class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+              <div class="lg:col-span-7">
+                <span
+                  class="inline-flex items-center gap-2 rounded-full bg-primary-container/30 text-inverse-primary font-label-sm text-label-sm uppercase px-3.5 py-1.5 mb-4">
+                  WEEKLY GROWTH BRIEF
+                </span>
+                <h2
+                  class="font-headline-md md:font-headline-lg text-headline-md md:text-headline-lg text-inverse-on-surface mb-3">
+                  Get Actionable Growth Insights in Your Inbox
+                </h2>
+                <p
+                  class="font-body-lg text-body-lg text-inverse-on-surface/80 max-w-xl">
+                  Join 4,500+ founders and marketing leaders receiving our
+                  bi-weekly breakdown of SEO shifts, paid ad benchmarks, and
+                  conversion teardowns.
+                </p>
+              </div>
+              <div class="lg:col-span-5">
+                <form
+                  class="flex flex-col sm:flex-row gap-3"
+                  id="newsletter-form">
+                  <input
+                    class="flex-1 rounded-full bg-surface-container-lowest text-on-surface border border-outline-variant px-5 py-3.5 font-body-md text-body-md placeholder:text-outline focus:border-primary focus:ring-2 focus:ring-primary/30 outline-none"
+                    placeholder="Enter your work email"
+                    required=""
+                    type="email" />
+                  <button
+                    class="rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg px-7 py-3.5 shadow-md hover:bg-primary active:scale-95 transition-all duration-200 shrink-0"
+                    type="submit">
+                    Subscribe
+                  </button>
+                </form>
+                <p
+                  class="font-body-md text-body-md text-inverse-primary mt-3 hidden"
+                  id="newsletter-feedback">
+                  Thanks for subscribing! Check your inbox for our latest growth
+                  guide.
+                </p>
+                <p
+                  class="font-label-sm text-label-sm text-inverse-on-surface/60 mt-3 uppercase">
+                  No spam. Unsubscribe anytime.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- 7. Dark Corporate Footer -->
+    <footer
+      class="bg-inverse-surface text-inverse-on-surface border-t border-outline-variant">
+      <div class="w-full max-w-7xl mx-auto px-margin py-space-xl">
+        <div
+          class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-10 border-b border-outline/40">
+          <!-- Brand Summary -->
+          <div class="lg:col-span-4 space-y-4">
+            <a class="inline-flex items-center gap-2.5" href="/index.html"
+              ><p
+                class="bg-white rounded-md px-2.5 py-1.5 inline-flex items-center"
+                style="
+                  border: 1.5px solid rgb(251, 191, 36);
+                  box-shadow: rgba(245, 158, 11, 0.28) 0px 0px 14px;
+                ">
+                <img
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuCqKuCjWVt0Nlcc1rHFHWvmdVFFrwPZluPM-rrQ4olou8QVoKe6F3gYeqLR8ugKQhPMq5FCkSjzh6bgN3vpq-VSY9ykgUnX8X_qvmUKGCSsuJLlXD_g9G14kGjT688X0rqDa914bJmXITC0jI_9kQevDx7x1x9awJvC_eDRCl9LuTEf8l2VGwuhVrMdtcagv1LqMqyDklgy2tq9BTIhR5e2NtiNffMKmNc3h9L3G94Yx4eklj65txNgHA"
+                  alt="Sunrisers Digital Hub"
+                  class="h-12 w-auto object-contain" /></p
+            ></a>
+            <p
+              class="font-body-md text-body-md text-inverse-on-surface/80 max-w-sm">
+              A Bangalore-based digital marketing agency helping ambitious B2B
+              and growth-stage brands scale through SEO, paid media, and
+              conversion-focused web design.
+            </p>
+            <!-- Social Media Icons -->
+            <div class="flex items-center gap-3 pt-2">
+              <a
+                aria-label="LinkedIn"
+                class="w-9 h-9 rounded-full bg-on-surface/20 text-inverse-on-surface hover:bg-primary-container hover:text-on-primary flex items-center justify-center transition-colors"
+                href="#">
+                <span class="material-symbols-outlined text-[18px]">share</span>
+              </a>
+              <a
+                aria-label="Instagram"
+                class="w-9 h-9 rounded-full bg-on-surface/20 text-inverse-on-surface hover:bg-primary-container hover:text-on-primary flex items-center justify-center transition-colors"
+                href="#">
+                <span class="material-symbols-outlined text-[18px]"
+                  >photo_camera</span
+                >
+              </a>
+              <a
+                aria-label="YouTube"
+                class="w-9 h-9 rounded-full bg-on-surface/20 text-inverse-on-surface hover:bg-primary-container hover:text-on-primary flex items-center justify-center transition-colors"
+                href="#">
+                <span class="material-symbols-outlined text-[18px]"
+                  >play_circle</span
+                >
+              </a>
+            </div>
+          </div>
+          <!-- Quick Links -->
+          <div class="lg:col-span-2 space-y-3">
+            <h3
+              class="font-label-md text-label-md text-inverse-primary uppercase">
+              Quick Links
+            </h3>
+            <ul class="space-y-2.5">
+              <li>
+                <a
+                  class="text-inverse-on-surface/80 font-body-md text-body-md hover:text-inverse-primary transition-colors"
+                  href="/index.html"
+                  >Home</a
+                >
+              </li>
+              <li>
+                <a
+                  class="text-inverse-on-surface/80 font-body-md text-body-md hover:text-inverse-primary transition-colors"
+                  href="/about.html"
+                  >About Us</a
+                >
+              </li>
+              <li>
+                <a
+                  class="text-inverse-on-surface/80 font-body-md text-body-md hover:text-inverse-primary transition-colors"
+                  href="#"
+                  >Case Studies</a
+                >
+              </li>
+              <li>
+                <a
+                  class="text-inverse-primary font-label-lg text-label-lg"
+                  href="/blogs.html"
+                  >Blogs</a
+                >
+              </li>
+              <li>
+                <a
+                  class="text-inverse-on-surface/80 font-body-md text-body-md hover:text-inverse-primary transition-colors"
+                  href="/contact.html"
+                  >Contact</a
+                >
+              </li>
+            </ul>
+          </div>
+          <!-- Services -->
+          <div class="lg:col-span-3 space-y-3">
+            <h3
+              class="font-label-md text-label-md text-inverse-primary uppercase">
+              Services
+            </h3>
+            <ul class="space-y-2.5">
+              <li>
+                <a
+                  class="text-inverse-on-surface/80 font-body-md text-body-md hover:text-inverse-primary transition-colors"
+                  href="#"
+                  >SEO &amp; AI Search (GEO)</a
+                >
+              </li>
+              <li>
+                <a
+                  class="text-inverse-on-surface/80 font-body-md text-body-md hover:text-inverse-primary transition-colors"
+                  href="#"
+                  >Google &amp; Meta Paid Ads</a
+                >
+              </li>
+              <li>
+                <a
+                  class="text-inverse-on-surface/80 font-body-md text-body-md hover:text-inverse-primary transition-colors"
+                  href="#"
+                  >Conversion Web Design</a
+                >
+              </li>
+              <li>
+                <a
+                  class="text-inverse-on-surface/80 font-body-md text-body-md hover:text-inverse-primary transition-colors"
+                  href="#"
+                  >B2B Lead Generation</a
+                >
+              </li>
+            </ul>
+          </div>
+          <!-- Contact -->
+          <div class="lg:col-span-3 space-y-3">
+            <h3
+              class="font-label-md text-label-md text-inverse-primary uppercase">
+              Contact
+            </h3>
+            <ul class="space-y-3">
+              <li
+                class="flex items-start gap-2.5 text-inverse-on-surface/80 font-body-md text-body-md">
+                <span
+                  class="material-symbols-outlined text-[18px] text-inverse-primary mt-1"
+                  >phone</span
+                >
+                <a
+                  class="hover:text-inverse-primary transition-colors"
+                  href="tel:+919739932329"
+                  target="_blank"
+                  >+91 9739932329</a
+                >
+              </li>
+              <li
+                class="flex items-start gap-2.5 text-inverse-on-surface/80 font-body-md text-body-md">
+                <span
+                  class="material-symbols-outlined text-[18px] text-inverse-primary mt-1"
+                  >mail</span
+                >
+                <a
+                  class="hover:text-inverse-primary transition-colors"
+                  href="mailto:info@sunrisersdigitalhub.com"
+                  target="_blank"
+                  >info@sunrisersdigitalhub.com</a
+                >
+              </li>
+              <li
+                class="flex items-start gap-2.5 text-inverse-on-surface/80 font-body-md text-body-md">
+                <span
+                  class="material-symbols-outlined text-[18px] text-inverse-primary mt-1"
+                  >location_on</span
+                >
+                <a
+                  class="font-body-md text-body-md text-inverse-on-surface/80 hover:text-inverse-primary transition-colors duration-200"
+                  href="https://maps.google.com/?cid=5194668251400133982&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAMYASAF"
+                  target="_blank"
+                  >Bangalore, India</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div
+          class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+          <p class="font-body-md text-body-md text-inverse-on-surface/80">
+            © 2026 Sunrisers Digital Hub. All rights reserved.
+          </p>
+          <div class="flex items-center gap-6">
+            <a
+              class="text-inverse-on-surface/80 font-body-md text-body-md hover:text-inverse-primary transition-colors"
+              href="#"
+              >Privacy Policy</a
+            >
+            <a
+              class="text-inverse-on-surface/80 font-body-md text-body-md hover:text-inverse-primary transition-colors"
+              href="#"
+              >Terms of Service</a
+            >
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script type="text/javascript">
+      // use this in console for make slug from headings or any string
+      function createSlug(str) {
+        return str
+          .toLowerCase()
+          .replace(/&/g, 'and') // Handle HTML entities specifically
+          .replace(/[^a-z0-9\s-]/g, '') // Remove special characters
+          .trim()
+          .replace(/\s+/g, '-') // Replace spaces with hyphens
+          .replace(/-+/g, '-'); // Remove duplicate hyphens
+      }
+      (function () {
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        if (mobileMenuBtn && mobileMenu) {
+          mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+          });
+        }
+
+        const filterPills = document.querySelectorAll('.filter-pill');
+        const articleCards = document.querySelectorAll('.article-card');
+        const searchInput = document.getElementById('blog-search');
+        const resultsCount = document.getElementById('results-count');
+        const emptyState = document.getElementById('empty-state');
+        const resetFiltersBtn = document.getElementById('reset-filters-btn');
+
+        let activeCategory = 'all';
+
+        function filterArticles() {
+          const query = (searchInput ? searchInput.value : '')
+            .trim()
+            .toLowerCase();
+          let visibleCount = 0;
+
+          articleCards.forEach((card) => {
+            const category = card.getAttribute('data-category');
+            const text = card.textContent.toLowerCase();
+            const matchesCategory =
+              activeCategory === 'all' || category === activeCategory;
+            const matchesQuery = !query || text.includes(query);
+
+            if (matchesCategory && matchesQuery) {
+              card.classList.remove('hidden');
+              visibleCount++;
+            } else {
+              card.classList.add('hidden');
+            }
+          });
+
+          if (resultsCount) {
+            resultsCount.textContent = `Showing ${visibleCount} ${visibleCount === 1 ? 'article' : 'articles'}`;
+          }
+
+          if (emptyState) {
+            emptyState.classList.toggle('hidden', visibleCount > 0);
+          }
+        }
+
+        filterPills.forEach((pill) => {
+          pill.addEventListener('click', () => {
+            activeCategory = pill.getAttribute('data-category');
+            filterPills.forEach((btn) => {
+              btn.classList.remove(
+                'bg-primary-container',
+                'text-on-primary',
+                'shadow-sm',
+              );
+              btn.classList.add(
+                'bg-surface-container-lowest',
+                'text-on-surface-variant',
+                'border',
+                'border-outline-variant',
+              );
+            });
+            pill.classList.add(
+              'bg-primary-container',
+              'text-on-primary',
+              'shadow-sm',
+            );
+            pill.classList.remove(
+              'bg-surface-container-lowest',
+              'text-on-surface-variant',
+              'border',
+              'border-outline-variant',
+            );
+            filterArticles();
+          });
+        });
+
+        if (searchInput) {
+          searchInput.addEventListener('input', filterArticles);
+        }
+
+        if (resetFiltersBtn) {
+          resetFiltersBtn.addEventListener('click', () => {
+            if (searchInput) searchInput.value = '';
+            const allPill = document.querySelector(
+              '.filter-pill[data-category="all"]',
+            );
+            if (allPill) allPill.click();
+          });
+        }
+
+        const newsletterForm = document.getElementById('newsletter-form');
+        const newsletterFeedback = document.getElementById(
+          'newsletter-feedback',
+        );
+        if (newsletterForm && newsletterFeedback) {
+          newsletterForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            newsletterFeedback.classList.remove('hidden');
+            newsletterForm.reset();
+          });
+        }
+      })();
+    </script>
+  </body>
+</html>
