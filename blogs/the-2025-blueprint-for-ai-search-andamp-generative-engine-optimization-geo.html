@@ -182,70 +182,135 @@
     class="bg-background text-on-background antialiased selection:bg-primary-fixed selection:text-on-primary-fixed">
     <!-- 1. Header Navigation -->
     <header
-      class="sticky top-0 z-50 w-full bg-surface-container-lowest/90 backdrop-blur-md border-b border-outline-variant shadow-sm">
+      class="sticky top-0 z-50 w-full bg-surface-container-lowest/90 backdrop-blur-md shadow-sm">
       <div
-        class="w-full max-w-7xl mx-auto px-margin flex items-center justify-between py-4">
-        <!-- <a class="flex items-center gap-2.5 group" href="#">
-          <span
-            class="w-8 h-8 rounded-lg bg-primary-container text-on-primary flex items-center justify-center shadow-sm">
-            <span class="material-symbols-outlined text-[18px]">wb_sunny</span>
-          </span>
-          <span
-            class="font-headline-sm text-headline-sm text-on-surface tracking-tight"
-            >Sunrisers Digital Hub</span
-          >
-        </a> -->
-        <a class="flex items-center shrink-0 focus:outline-none" href="#top">
+        class="w-full max-w-7xl mx-auto px-margin flex items-center justify-between py-0">
+        <a
+          class="flex items-center shrink-0 focus:outline-none"
+          href="/index.html#top">
           <img
             alt="Sunrisers Digital Hub"
-            class="h-14 w-auto object-contain"
-            src="https://lh3.googleusercontent.com/aida-public/AB6AXuByXRAZ2a-D_N7c-e027yvEDcbZm-3tPShgA4NdzXDzQgxny3FkEGDO2k5dLzhHoaEQStd-kKYH-LhF4LlQA0sJ7a3GAOXltxgxh_JbpFpF09sUuU6oTszFFcorqq8Ex8lWxvBfCMJTv_X5ZNyQgK7LkZ4sQ0OQ8fGGWR-h4RycX8nS0zyeEOSy-N2FkJACxoI7Ro9lZgKiV8WRupjqQvFfKuCPSA880VGs2eMiJdg6CBhaRFXb-KZr7g" />
+            class="h-20 w-auto object-contain mix-blend-normal"
+            src="/images/logo.webp"
+            loading="lazy"
+            fetchpriority="high" />
         </a>
-        <nav
-          aria-label="Primary Navigation"
-          class="hidden md:flex items-center gap-7">
+        <!-- Desktop Navigation -->
+        <nav class="hidden xl:flex items-center gap-7">
           <a
-            class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-200"
+            class="text-on-surface-variant font-label-lg text-label-lg hover:text-primary transition-colors duration-200"
             href="/index.html"
             >Home</a
           >
           <a
-            class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-200"
+            class="text-primary font-label-lg text-label-lg transition-colors duration-200"
             href="/about.html"
             >About</a
           >
           <a
-            class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-200"
-            href="#"
+            class="text-on-surface-variant font-label-lg text-label-lg hover:text-primary transition-colors duration-200"
+            href="/index.html#services"
             >Services</a
           >
           <a
-            class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-200"
-            href="#"
+            class="text-on-surface-variant font-label-lg text-label-lg hover:text-primary transition-colors duration-200"
+            href="/index.html#why-us"
             >Why Us</a
           >
           <a
-            class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-200"
-            href="#"
+            class="text-on-surface-variant font-label-lg text-label-lg hover:text-primary transition-colors duration-200"
+            href="/index.html#work"
             >Portfolio</a
           >
           <a
-            aria-current="page"
-            class="font-label-lg text-label-lg text-primary transition-colors duration-200 relative py-1 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-full after:h-0.5 after:bg-primary-container after:rounded-full"
+            class="text-on-surface-variant font-label-lg text-label-lg hover:text-primary transition-colors duration-200"
             href="/blogs.html"
             >Blogs</a
           >
           <a
-            class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-200"
+            class="text-on-surface-variant font-label-lg text-label-lg hover:text-primary transition-colors duration-200"
             href="/contact.html"
             >Contact</a
           >
         </nav>
+        <!-- Desktop CTA & Mobile Menu Toggle -->
         <div class="flex items-center gap-3">
           <a
-            class="inline-flex items-center gap-2 rounded-full bg-primary-container text-on-primary px-5 py-2.5 font-label-lg text-label-lg shadow-md hover:bg-primary hover:-translate-y-0.5 active:scale-95 transition-all duration-200"
-            href="/contact.html#contact-form">
-            <span>Get a Free Consultation</span>
+            class="hidden lg:inline-flex items-center justify-center rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg px-6 py-3 primary-cta-shadow hover:-translate-y-0.5 active:scale-95 transition-all duration-200"
+            href="#consultation"
+            onclick="
+              gtag('event', 'click', {
+                event_category: 'CTA',
+                event_label: 'Get a Free Consultation',
+              })
+            ">
+            Get a Free Consultation
+          </a>
+          <button
+            aria-label="Toggle Menu"
+            class="xl:hidden inline-flex items-center justify-center p-2 rounded-lg text-on-surface hover:bg-surface-container-low transition-colors"
+            id="mobile-menu-drawer-toggle"
+            type="button">
+            <span class="material-symbols-outlined">menu</span>
+          </button>
+        </div>
+      </div>
+      <!-- Mobile Navigation Drawer -->
+      <div
+        class="hidden xl:hidden bg-surface-container-lowest/95 backdrop-blur-md px-margin pb-6 pt-2 border-t border-outline-variant/40"
+        id="mobile-menu-drawer">
+        <div class="flex flex-col gap-3">
+          <a
+            class="py-2 text-on-surface-variant font-label-lg text-label-lg hover:text-primary"
+            href="/index.html"
+            >Home</a
+          >
+          <a
+            class="py-2 text-primary font-label-lg text-label-lg"
+            href="/about.html"
+            >About</a
+          >
+          <a
+            class="py-2 text-on-surface-variant font-label-lg text-label-lg hover:text-primary"
+            href="/index.html#services"
+            >Services</a
+          >
+          <a
+            class="py-2 text-on-surface-variant font-label-lg text-label-lg hover:text-primary"
+            href="/index.html#why-us"
+            >Why Us</a
+          >
+          <a
+            class="py-2 text-on-surface-variant font-label-lg text-label-lg hover:text-primary"
+            href="/index.html#work"
+            >Portfolio</a
+          >
+          <a
+            class="py-2 text-on-surface-variant font-label-lg text-label-lg hover:text-primary"
+            href="/blogs.html"
+            >Blogs</a
+          >
+          <a
+            class="py-2 text-on-surface-variant font-label-lg text-label-lg hover:text-primary"
+            href="/contact.html"
+            onclick="
+              gtag('event', 'click', {
+                event_category: 'Navigation',
+                event_label: 'Contact',
+              })
+            "
+            >Contact</a
+          >
+          <a
+            class="mt-2 inline-flex items-center justify-center rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg px-6 py-3 primary-cta-shadow"
+            href="#consultation"
+            onclick="
+              gtag('event', 'click', {
+                event_category: 'CTA',
+                event_label: 'Get a Free Consultation',
+              })
+            ">
+            Get a Free Consultation
           </a>
         </div>
       </div>
@@ -1026,6 +1091,23 @@
       </div>
     </section>
     <script type="text/javascript">
+      const mobileMenuDrawer = document.getElementById('mobile-menu-drawer');
+      const mobileMenuDrawerBtn = document.getElementById(
+        'mobile-menu-drawer-toggle',
+      );
+      if (mobileMenuDrawer && mobileMenuDrawerBtn) {
+        mobileMenuDrawerBtn.addEventListener('click', () => {
+          mobileMenuDrawer.classList.toggle('hidden');
+        });
+      }
+
+      // after clicking the mobile menu link, close the menu
+      document.querySelectorAll('#mobile-menu-drawer a').forEach((link) => {
+        link.addEventListener('click', () => {
+          mobileMenuDrawer.classList.add('hidden');
+        });
+      });
+
       // Copy Link micro-interaction
       const copyBtn = document.getElementById('copy-link-btn');
       const copyText = document.getElementById('copy-link-text');
@@ -1079,5 +1161,12 @@
         sections.forEach((section) => observer.observe(section));
       }
     </script>
+
+    <script
+      async
+      src="https://whatsform.com/launcher.js"
+      id="wf-widget"
+      data-id="qq_uhV"
+      data-message="Message on WhatsApp"></script>
   </body>
 </html>

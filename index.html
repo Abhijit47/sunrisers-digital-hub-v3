@@ -267,76 +267,134 @@
   </head>
   <body
     class="bg-surface text-on-surface font-body-md text-body-md antialiased selection:bg-primary-fixed selection:text-primary">
-    <!-- 1) Sticky TopNavBar -->
+    <!-- Sticky Glassmorphic Header -->
     <header
-      class="sticky top-0 z-50 w-full bg-surface-container-lowest/90 dark:bg-inverse-surface/90 backdrop-blur-md shadow-sm dark:shadow-none">
+      class="sticky top-0 z-50 w-full bg-surface-container-lowest/90 backdrop-blur-md shadow-sm">
       <div
-        class="w-full max-w-7xl mx-auto px-margin flex items-center justify-between py-4">
-        <a class="flex items-center gap-2.5 group shrink-0" href="/index.html"
-          ><img
-            src="https://lh3.googleusercontent.com/aida-public/AB6AXuD7XXVxchQqtklOjx1Lh2xyMXCfFNaCRUuXq9D1qTlSELGeprNfCqF2PLhE80c7ZlegaX-apF427mppaCwNek8obAqKQtI4xJ_YZ-vNgavpzrYuKHg_lgANnJbBh3I3hjUiXDIFXwvmH7eUcPSkLbuh2ilZm9H8K8pFNwigFdQY-HTZB5MDUXfGv4G4DVQHgZyruFLhgqkvWfY_ySt_mDLgxtVeuTfx-JcW8JV3_tiOrZ9OUOzT6I16fw"
+        class="w-full max-w-7xl mx-auto px-margin flex items-center justify-between py-0">
+        <a
+          class="flex items-center shrink-0 focus:outline-none"
+          href="/index.html#top">
+          <img
             alt="Sunrisers Digital Hub"
-            class="h-14 w-auto object-contain"
-        /></a>
-        <nav
-          aria-label="Primary Navigation"
-          class="hidden lg:flex items-center gap-6">
+            class="h-20 w-auto object-contain mix-blend-normal"
+            src="/images/logo.webp"
+            loading="lazy"
+            fetchpriority="high" />
+        </a>
+        <!-- Desktop Navigation -->
+        <nav class="hidden xl:flex items-center gap-7">
           <a
-            class="text-on-surface-variant dark:text-surface-variant font-label-lg text-label-lg hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 active:scale-95"
+            class="text-on-surface-variant font-label-lg text-label-lg hover:text-primary transition-colors duration-200"
             href="/index.html"
             >Home</a
           >
           <a
-            class="text-on-surface-variant dark:text-surface-variant font-label-lg text-label-lg hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 active:scale-95"
+            class="text-primary font-label-lg text-label-lg transition-colors duration-200"
             href="/about.html"
             >About</a
           >
           <a
-            class="text-on-surface-variant dark:text-surface-variant font-label-lg text-label-lg hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 active:scale-95"
-            href="#services"
+            class="text-on-surface-variant font-label-lg text-label-lg hover:text-primary transition-colors duration-200"
+            href="/index.html#services"
             >Services</a
           >
           <a
-            class="text-on-surface-variant dark:text-surface-variant font-label-lg text-label-lg hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 active:scale-95"
-            href="#why-us"
+            class="text-on-surface-variant font-label-lg text-label-lg hover:text-primary transition-colors duration-200"
+            href="/index.html#why-us"
             >Why Us</a
           >
           <a
-            class="text-on-surface-variant dark:text-surface-variant font-label-lg text-label-lg hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 active:scale-95"
-            href="#work"
+            class="text-on-surface-variant font-label-lg text-label-lg hover:text-primary transition-colors duration-200"
+            href="/index.html#work"
             >Portfolio</a
           >
           <a
-            class="text-on-surface-variant dark:text-surface-variant font-label-lg text-label-lg hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 active:scale-95"
+            class="text-on-surface-variant font-label-lg text-label-lg hover:text-primary transition-colors duration-200"
             href="/blogs.html"
             >Blogs</a
           >
           <a
-            class="text-on-surface-variant dark:text-surface-variant font-label-lg text-label-lg hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 active:scale-95"
+            class="text-on-surface-variant font-label-lg text-label-lg hover:text-primary transition-colors duration-200"
             href="/contact.html"
             >Contact</a
           >
         </nav>
-        <div class="flex items-center gap-4 shrink-0">
+        <!-- Desktop CTA & Mobile Menu Toggle -->
+        <div class="flex items-center gap-3">
           <a
-            class="hidden sm:inline-flex items-center gap-1.5 font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors"
-            href="tel:+919110632329"
+            class="hidden lg:inline-flex items-center justify-center rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg px-6 py-3 primary-cta-shadow hover:-translate-y-0.5 active:scale-95 transition-all duration-200"
+            href="#consultation"
             onclick="
               gtag('event', 'click', {
                 event_category: 'CTA',
-                event_label: 'Phone Call',
+                event_label: 'Get a Free Consultation',
               })
             ">
-            <span class="material-symbols-outlined text-[18px]">call</span>
-            <span>+91-9110632329</span>
+            Get a Free Consultation
           </a>
+          <button
+            aria-label="Toggle Menu"
+            class="xl:hidden inline-flex items-center justify-center p-2 rounded-lg text-on-surface hover:bg-surface-container-low transition-colors"
+            id="mobile-menu-drawer-toggle"
+            type="button">
+            <span class="material-symbols-outlined">menu</span>
+          </button>
+        </div>
+      </div>
+      <!-- Mobile Navigation Drawer -->
+      <div
+        class="hidden xl:hidden bg-surface-container-lowest/95 backdrop-blur-md px-margin pb-6 pt-2 border-t border-outline-variant/40"
+        id="mobile-menu-drawer">
+        <div class="flex flex-col gap-3">
           <a
-            class="inline-flex items-center justify-center rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg px-5 py-3 primary-cta-shadow hover:-translate-y-0.5 transition-all duration-200 active:scale-95"
-            href="#contact"
+            class="py-2 text-on-surface-variant font-label-lg text-label-lg hover:text-primary"
+            href="/index.html"
+            >Home</a
+          >
+          <a
+            class="py-2 text-primary font-label-lg text-label-lg"
+            href="/about.html"
+            >About</a
+          >
+          <a
+            class="py-2 text-on-surface-variant font-label-lg text-label-lg hover:text-primary"
+            href="/index.html#services"
+            >Services</a
+          >
+          <a
+            class="py-2 text-on-surface-variant font-label-lg text-label-lg hover:text-primary"
+            href="/index.html#why-us"
+            >Why Us</a
+          >
+          <a
+            class="py-2 text-on-surface-variant font-label-lg text-label-lg hover:text-primary"
+            href="/index.html#work"
+            >Portfolio</a
+          >
+          <a
+            class="py-2 text-on-surface-variant font-label-lg text-label-lg hover:text-primary"
+            href="/blogs.html"
+            >Blogs</a
+          >
+          <a
+            class="py-2 text-on-surface-variant font-label-lg text-label-lg hover:text-primary"
+            href="/contact.html"
+            onclick="
+              gtag('event', 'click', {
+                event_category: 'Navigation',
+                event_label: 'Contact',
+              })
+            "
+            >Contact</a
+          >
+          <a
+            class="mt-2 inline-flex items-center justify-center rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg px-6 py-3 primary-cta-shadow"
+            href="#consultation"
             onclick="
               gtag('event', 'click', {
                 event_category: 'CTA',
-                event_label: 'Free Consultation',
+                event_label: 'Get a Free Consultation',
               })
             ">
             Get a Free Consultation
@@ -1935,7 +1993,7 @@
         </div>
       </section>
       <!-- 14) Final Call-to-Action -->
-      <section class="py-16 bg-surface">
+      <section class="py-16 bg-surface" id="consultation">
         <div class="max-w-7xl mx-auto px-margin">
           <div
             class="rounded-xl bg-primary-container text-on-primary p-10 lg:p-14 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8 primary-cta-shadow">
@@ -2383,6 +2441,23 @@
       </div>
     </footer>
     <script type="text/javascript">
+      const mobileMenuDrawer = document.getElementById('mobile-menu-drawer');
+      const mobileMenuDrawerBtn = document.getElementById(
+        'mobile-menu-drawer-toggle',
+      );
+      if (mobileMenuDrawer && mobileMenuDrawerBtn) {
+        mobileMenuDrawerBtn.addEventListener('click', () => {
+          mobileMenuDrawer.classList.toggle('hidden');
+        });
+      }
+
+      // after clicking the mobile menu link, close the menu
+      document.querySelectorAll('#mobile-menu-drawer a').forEach((link) => {
+        link.addEventListener('click', () => {
+          mobileMenuDrawer.classList.add('hidden');
+        });
+      });
+
       // Interactive Growth Overview Dashboard Tabs
       const phaseData = {
         discover: {
@@ -2518,13 +2593,12 @@
           fbq('track', 'Lead'); // Use 'trackCustom' for non-standard events
         });
     </script>
+
+    <script
+      async
+      src="https://whatsform.com/launcher.js"
+      id="wf-widget"
+      data-id="qq_uhV"
+      data-message="Message on WhatsApp"></script>
   </body>
 </html>
-
-<!-- document
-        .getElementById('contact-form')
-        .addEventListener('submit', (e) => {
-          e.preventDefault();
-          document.getElementById('form-status').classList.remove('hidden');
-          e.target.reset();
-        }); -->

@@ -263,15 +263,19 @@
     <header
       class="sticky top-0 z-50 w-full bg-surface-container-lowest/90 backdrop-blur-md shadow-sm">
       <div
-        class="w-full max-w-7xl mx-auto px-margin flex items-center justify-between py-4">
-        <a class="flex items-center shrink-0 focus:outline-none" href="#top">
+        class="w-full max-w-7xl mx-auto px-margin flex items-center justify-between py-0">
+        <a
+          class="flex items-center shrink-0 focus:outline-none"
+          href="/index.html#top">
           <img
             alt="Sunrisers Digital Hub"
-            class="h-14 w-auto object-contain"
-            src="https://lh3.googleusercontent.com/aida-public/AB6AXuByXRAZ2a-D_N7c-e027yvEDcbZm-3tPShgA4NdzXDzQgxny3FkEGDO2k5dLzhHoaEQStd-kKYH-LhF4LlQA0sJ7a3GAOXltxgxh_JbpFpF09sUuU6oTszFFcorqq8Ex8lWxvBfCMJTv_X5ZNyQgK7LkZ4sQ0OQ8fGGWR-h4RycX8nS0zyeEOSy-N2FkJACxoI7Ro9lZgKiV8WRupjqQvFfKuCPSA880VGs2eMiJdg6CBhaRFXb-KZr7g" />
+            class="h-20 w-auto object-contain mix-blend-normal"
+            src="/images/logo.webp"
+            loading="lazy"
+            fetchpriority="high" />
         </a>
         <!-- Desktop Navigation -->
-        <nav class="hidden lg:flex items-center gap-7">
+        <nav class="hidden xl:flex items-center gap-7">
           <a
             class="text-on-surface-variant font-label-lg text-label-lg hover:text-primary transition-colors duration-200"
             href="/index.html"
@@ -284,17 +288,17 @@
           >
           <a
             class="text-on-surface-variant font-label-lg text-label-lg hover:text-primary transition-colors duration-200"
-            href="#services"
+            href="/index.html#services"
             >Services</a
           >
           <a
             class="text-on-surface-variant font-label-lg text-label-lg hover:text-primary transition-colors duration-200"
-            href="#why-us"
+            href="/index.html#why-us"
             >Why Us</a
           >
           <a
             class="text-on-surface-variant font-label-lg text-label-lg hover:text-primary transition-colors duration-200"
-            href="#portfolio"
+            href="/index.html#work"
             >Portfolio</a
           >
           <a
@@ -311,7 +315,7 @@
         <!-- Desktop CTA & Mobile Menu Toggle -->
         <div class="flex items-center gap-3">
           <a
-            class="hidden sm:inline-flex items-center justify-center rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg px-6 py-3 primary-cta-shadow hover:-translate-y-0.5 active:scale-95 transition-all duration-200"
+            class="hidden lg:inline-flex items-center justify-center rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg px-6 py-3 primary-cta-shadow hover:-translate-y-0.5 active:scale-95 transition-all duration-200"
             href="#consultation"
             onclick="
               gtag('event', 'click', {
@@ -323,8 +327,8 @@
           </a>
           <button
             aria-label="Toggle Menu"
-            class="lg:hidden inline-flex items-center justify-center p-2 rounded-lg text-on-surface hover:bg-surface-container-low transition-colors"
-            id="mobile-menu-btn"
+            class="xl:hidden inline-flex items-center justify-center p-2 rounded-lg text-on-surface hover:bg-surface-container-low transition-colors"
+            id="mobile-menu-drawer-toggle"
             type="button">
             <span class="material-symbols-outlined">menu</span>
           </button>
@@ -332,36 +336,38 @@
       </div>
       <!-- Mobile Navigation Drawer -->
       <div
-        class="hidden lg:hidden bg-surface-container-lowest/95 backdrop-blur-md px-margin pb-6 pt-2 border-t border-outline-variant/40"
-        id="mobile-menu">
+        class="hidden xl:hidden bg-surface-container-lowest/95 backdrop-blur-md px-margin pb-6 pt-2 border-t border-outline-variant/40"
+        id="mobile-menu-drawer">
         <div class="flex flex-col gap-3">
           <a
             class="py-2 text-on-surface-variant font-label-lg text-label-lg hover:text-primary"
-            href="#home"
+            href="/index.html"
             >Home</a
           >
-          <a class="py-2 text-primary font-label-lg text-label-lg" href="#about"
+          <a
+            class="py-2 text-primary font-label-lg text-label-lg"
+            href="/about.html"
             >About</a
           >
           <a
             class="py-2 text-on-surface-variant font-label-lg text-label-lg hover:text-primary"
-            href="#services"
+            href="/index.html#services"
             >Services</a
           >
           <a
             class="py-2 text-on-surface-variant font-label-lg text-label-lg hover:text-primary"
-            href="#why-us"
+            href="/index.html#why-us"
             >Why Us</a
           >
           <a
             class="py-2 text-on-surface-variant font-label-lg text-label-lg hover:text-primary"
-            href="#portfolio"
+            href="/index.html#work"
             >Portfolio</a
           >
           <a
             class="py-2 text-on-surface-variant font-label-lg text-label-lg hover:text-primary"
-            href="#blog"
-            >Blog</a
+            href="/blogs.html"
+            >Blogs</a
           >
           <a
             class="py-2 text-on-surface-variant font-label-lg text-label-lg hover:text-primary"
@@ -1499,13 +1505,15 @@
           class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-inverse-on-surface/15">
           <!-- Brand Column -->
           <div class="lg:col-span-4 space-y-4">
-            <div
-              class="inline-block rounded-xl bg-surface-container-lowest px-4 py-2.5">
+            <a
+              href="/"
+              class="inline-block rounded-md bg-surface-container-lowest px-4 py-2.5">
               <img
                 alt="Sunrisers Digital Hub"
                 class="h-9 w-auto object-contain"
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuByXRAZ2a-D_N7c-e027yvEDcbZm-3tPShgA4NdzXDzQgxny3FkEGDO2k5dLzhHoaEQStd-kKYH-LhF4LlQA0sJ7a3GAOXltxgxh_JbpFpF09sUuU6oTszFFcorqq8Ex8lWxvBfCMJTv_X5ZNyQgK7LkZ4sQ0OQ8fGGWR-h4RycX8nS0zyeEOSy-N2FkJACxoI7Ro9lZgKiV8WRupjqQvFfKuCPSA880VGs2eMiJdg6CBhaRFXb-KZr7g" />
-            </div>
+                src="/images/logo.webp"
+                loading="lazy" />
+            </a>
             <p
               class="font-body-md text-body-md text-inverse-on-surface/80 max-w-sm">
               A Bangalore-based digital marketing agency helping ambitious
@@ -1680,14 +1688,30 @@
         </div>
       </div>
     </footer>
-    <script>
-      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
-      const mobileMenu = document.getElementById('mobile-menu');
-      if (mobileMenuBtn && mobileMenu) {
-        mobileMenuBtn.addEventListener('click', () => {
-          mobileMenu.classList.toggle('hidden');
+    <script type="text/javascript">
+      const mobileMenuDrawer = document.getElementById('mobile-menu-drawer');
+      const mobileMenuDrawerBtn = document.getElementById(
+        'mobile-menu-drawer-toggle',
+      );
+      if (mobileMenuDrawer && mobileMenuDrawerBtn) {
+        mobileMenuDrawerBtn.addEventListener('click', () => {
+          mobileMenuDrawer.classList.toggle('hidden');
         });
       }
+
+      // after clicking the mobile menu link, close the menu
+      document.querySelectorAll('#mobile-menu-drawer a').forEach((link) => {
+        link.addEventListener('click', () => {
+          mobileMenuDrawer.classList.add('hidden');
+        });
+      });
     </script>
+
+    <script
+      async
+      src="https://whatsform.com/launcher.js"
+      id="wf-widget"
+      data-id="qq_uhV"
+      data-message="Message on WhatsApp"></script>
   </body>
 </html>

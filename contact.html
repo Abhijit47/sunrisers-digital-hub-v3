@@ -260,45 +260,44 @@
     class="bg-surface text-on-surface font-body-md text-body-md antialiased selection:bg-primary-fixed selection:text-primary">
     <!-- 1. Sticky Top Navigation Bar -->
     <header
-      class="sticky top-0 z-50 w-full bg-surface-container-lowest/90 backdrop-blur-md border-b border-outline-variant shadow-sm">
+      class="sticky top-0 z-50 w-full bg-surface-container-lowest/90 backdrop-blur-md shadow-sm">
       <div
-        class="w-full max-w-7xl mx-auto px-margin flex items-center justify-between py-4">
-        <!-- Brand Logo -->
+        class="w-full max-w-7xl mx-auto px-margin flex items-center justify-between py-0">
         <a
-          class="flex items-center gap-3 shrink-0 active:scale-95 transition-all duration-200"
-          href="/index.html">
+          class="flex items-center shrink-0 focus:outline-none"
+          href="/index.html#top">
           <img
             alt="Sunrisers Digital Hub"
-            class="h-14 w-auto object-contain"
-            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBO3iwN0vkBosblDf5DbE9tpF2eLEOUy_UCrpYO_1Fk0dwz4w1KO2OWMhSOW_hcJ_abJKQHdHJpTehp1XvODKghM776MJGFSVvkAq7NtLjUNOVaH3vmt__IZFgZGGAHpiQNrbTWvnS3YJRSM9dUrn0x-uDnLuBkx7yLVY0xST8f66uX3UyI7mMnBPlqA2fJorUxSkMNZKSm7a5u6gwKVKMTxQ5XrEBHI5iTQ9KOvEfztMkhz8Br4DTQnA" />
+            class="h-20 w-auto object-contain mix-blend-normal"
+            src="/images/logo.webp"
+            loading="lazy"
+            fetchpriority="high" />
         </a>
-        <!-- Desktop Navigation Links -->
-        <nav
-          aria-label="Primary Navigation"
-          class="hidden lg:flex items-center gap-7">
+        <!-- Desktop Navigation -->
+        <nav class="hidden xl:flex items-center gap-7">
           <a
             class="text-on-surface-variant font-label-lg text-label-lg hover:text-primary transition-colors duration-200"
             href="/index.html"
             >Home</a
           >
           <a
-            class="text-on-surface-variant font-label-lg text-label-lg hover:text-primary transition-colors duration-200"
+            class="text-primary font-label-lg text-label-lg transition-colors duration-200"
             href="/about.html"
             >About</a
           >
           <a
             class="text-on-surface-variant font-label-lg text-label-lg hover:text-primary transition-colors duration-200"
-            href="#"
+            href="/index.html#services"
             >Services</a
           >
           <a
             class="text-on-surface-variant font-label-lg text-label-lg hover:text-primary transition-colors duration-200"
-            href="#"
+            href="/index.html#why-us"
             >Why Us</a
           >
           <a
             class="text-on-surface-variant font-label-lg text-label-lg hover:text-primary transition-colors duration-200"
-            href="#"
+            href="/index.html#work"
             >Portfolio</a
           >
           <a
@@ -307,24 +306,28 @@
             >Blogs</a
           >
           <a
-            aria-current="page"
-            class="text-primary font-label-lg text-label-lg relative after:content-[''] after:absolute after:-bottom-1 after:left-0 after:w-full after:h-0.5 after:bg-primary-container after:rounded-full"
+            class="text-on-surface-variant font-label-lg text-label-lg hover:text-primary transition-colors duration-200"
             href="/contact.html"
             >Contact</a
           >
         </nav>
-        <!-- Trailing Primary Action & Mobile Toggle -->
+        <!-- Desktop CTA & Mobile Menu Toggle -->
         <div class="flex items-center gap-3">
           <a
-            class="hidden sm:inline-flex items-center justify-center rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg px-5 py-3 shadow-cta hover:bg-primary hover:-translate-y-0.5 active:scale-95 transition-all duration-200"
-            href="#contact-form">
+            class="hidden lg:inline-flex items-center justify-center rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg px-6 py-3 primary-cta-shadow hover:-translate-y-0.5 active:scale-95 transition-all duration-200"
+            href="#consultation"
+            onclick="
+              gtag('event', 'click', {
+                event_category: 'CTA',
+                event_label: 'Get a Free Consultation',
+              })
+            ">
             Get a Free Consultation
           </a>
           <button
-            aria-expanded="false"
             aria-label="Toggle Menu"
-            class="lg:hidden inline-flex items-center justify-center p-2 rounded-lg text-on-surface hover:bg-surface-container-low transition-colors"
-            id="mobile-menu-btn"
+            class="xl:hidden inline-flex items-center justify-center p-2 rounded-lg text-on-surface hover:bg-surface-container-low transition-colors"
+            id="mobile-menu-drawer-toggle"
             type="button">
             <span class="material-symbols-outlined">menu</span>
           </button>
@@ -332,50 +335,62 @@
       </div>
       <!-- Mobile Navigation Drawer -->
       <div
-        class="hidden lg:hidden bg-surface-container-lowest border-t border-outline-variant px-margin py-space-md"
-        id="mobile-menu">
-        <nav class="flex flex-col gap-3">
+        class="hidden xl:hidden bg-surface-container-lowest/95 backdrop-blur-md px-margin pb-6 pt-2 border-t border-outline-variant/40"
+        id="mobile-menu-drawer">
+        <div class="flex flex-col gap-3">
           <a
-            class="text-on-surface-variant font-label-lg text-label-lg py-2 hover:text-primary"
-            href="#"
+            class="py-2 text-on-surface-variant font-label-lg text-label-lg hover:text-primary"
+            href="/index.html"
             >Home</a
           >
           <a
-            class="text-on-surface-variant font-label-lg text-label-lg py-2 hover:text-primary"
-            href="#"
+            class="py-2 text-primary font-label-lg text-label-lg"
+            href="/about.html"
             >About</a
           >
           <a
-            class="text-on-surface-variant font-label-lg text-label-lg py-2 hover:text-primary"
-            href="#"
+            class="py-2 text-on-surface-variant font-label-lg text-label-lg hover:text-primary"
+            href="/index.html#services"
             >Services</a
           >
           <a
-            class="text-on-surface-variant font-label-lg text-label-lg py-2 hover:text-primary"
-            href="#"
+            class="py-2 text-on-surface-variant font-label-lg text-label-lg hover:text-primary"
+            href="/index.html#why-us"
             >Why Us</a
           >
           <a
-            class="text-on-surface-variant font-label-lg text-label-lg py-2 hover:text-primary"
-            href="#"
+            class="py-2 text-on-surface-variant font-label-lg text-label-lg hover:text-primary"
+            href="/index.html#work"
             >Portfolio</a
           >
           <a
-            class="text-on-surface-variant font-label-lg text-label-lg py-2 hover:text-primary"
-            href="#"
-            >Blog</a
+            class="py-2 text-on-surface-variant font-label-lg text-label-lg hover:text-primary"
+            href="/blogs.html"
+            >Blogs</a
           >
           <a
-            class="text-primary font-label-lg text-label-lg py-2"
-            href="#contact-form"
+            class="py-2 text-on-surface-variant font-label-lg text-label-lg hover:text-primary"
+            href="/contact.html"
+            onclick="
+              gtag('event', 'click', {
+                event_category: 'Navigation',
+                event_label: 'Contact',
+              })
+            "
             >Contact</a
           >
           <a
-            class="mt-2 inline-flex items-center justify-center rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg px-5 py-3 shadow-cta"
-            href="#contact-form">
+            class="mt-2 inline-flex items-center justify-center rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg px-6 py-3 primary-cta-shadow"
+            href="#consultation"
+            onclick="
+              gtag('event', 'click', {
+                event_category: 'CTA',
+                event_label: 'Get a Free Consultation',
+              })
+            ">
             Get a Free Consultation
           </a>
-        </nav>
+        </div>
       </div>
     </header>
     <main>
@@ -532,7 +547,7 @@
         </div>
       </section>
       <!-- 4. Main Contact Section (2-Column Asymmetric Layout) -->
-      <section class="pb-16 lg:pb-24" id="contact-form">
+      <section class="pb-16 lg:pb-24" id="consultation">
         <div class="max-w-7xl mx-auto px-margin">
           <div
             class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
@@ -1088,7 +1103,7 @@
               <li>
                 <a
                   class="font-label-lg text-label-lg text-inverse-primary"
-                  href="#contact-form"
+                  href="#consultation"
                   >Contact</a
                 >
               </li>
@@ -1201,16 +1216,22 @@
     <!-- Interactive Scripts -->
     <script type="text/javascript">
       // Mobile Menu Toggle
-      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
-      const mobileMenu = document.getElementById('mobile-menu');
-      if (mobileMenuBtn && mobileMenu) {
-        mobileMenuBtn.addEventListener('click', () => {
-          const isExpanded =
-            mobileMenuBtn.getAttribute('aria-expanded') === 'true';
-          mobileMenuBtn.setAttribute('aria-expanded', String(!isExpanded));
-          mobileMenu.classList.toggle('hidden');
+      const mobileMenuDrawer = document.getElementById('mobile-menu-drawer');
+      const mobileMenuDrawerBtn = document.getElementById(
+        'mobile-menu-drawer-toggle',
+      );
+      if (mobileMenuDrawer && mobileMenuDrawerBtn) {
+        mobileMenuDrawerBtn.addEventListener('click', () => {
+          mobileMenuDrawer.classList.toggle('hidden');
         });
       }
+
+      // after clicking the mobile menu link, close the menu
+      document.querySelectorAll('#mobile-menu-drawer a').forEach((link) => {
+        link.addEventListener('click', () => {
+          mobileMenuDrawer.classList.add('hidden');
+        });
+      });
 
       // FAQ Accordion
       const faqToggles = document.querySelectorAll('.faq-toggle');
@@ -1283,5 +1304,12 @@
       //   });
       // }
     </script>
+
+    <script
+      async
+      src="https://whatsform.com/launcher.js"
+      id="wf-widget"
+      data-id="qq_uhV"
+      data-message="Message on WhatsApp"></script>
   </body>
 </html>
