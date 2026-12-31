@@ -27,13 +27,13 @@
       content="B7v3HqDgdLTGugh821Fw-FbeYLEt2qCbL2NJ5idOjwI" />
 
     <script
-      async
+      defer
       src="https://www.googletagmanager.com/gtm.js?id=GTM-TR5XXSG8"></script>
     <!-- Google tag (gtag.js) -->
     <script
-      async
+      defer
       src="https://www.googletagmanager.com/gtag/js?id=G-8261S2YXT9"></script>
-    <script>
+    <script type="text/javascript">
       window.dataLayer = window.dataLayer || [];
       function gtag() {
         dataLayer.push(arguments);
@@ -45,7 +45,7 @@
     <!-- End Google Tag Code -->
 
     <!-- Meta Pixel Code -->
-    <script>
+    <script type="text/javascript">
       !(function (f, b, e, v, n, t, s) {
         if (f.fbq) return;
         n = f.fbq = function () {
@@ -82,7 +82,7 @@
     <!-- End Meta Pixel Code -->
 
     <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-    <script id="tailwind-config">
+    <script id="tailwind-config" type="text/javascript">
       tailwind.config = {
         darkMode: 'class',
         theme: {
@@ -240,6 +240,13 @@
         },
       };
     </script>
+    <script
+      type="module"
+      defer
+      src="https://whatsform.com/launcher.js"
+      id="wf-widget"
+      data-id="qq_uhV"
+      data-message="Talk with us 🗨️"></script>
     <style>
       .material-symbols-outlined {
         font-variation-settings:
@@ -281,7 +288,7 @@
             >Home</a
           >
           <a
-            class="text-primary font-label-lg text-label-lg transition-colors duration-200"
+            class="text-on-surface-variant font-label-lg text-label-lg transition-colors duration-200"
             href="/about.html"
             >About</a
           >
@@ -306,7 +313,7 @@
             >Blogs</a
           >
           <a
-            class="text-on-surface-variant font-label-lg text-label-lg hover:text-primary transition-colors duration-200"
+            class="text-primary font-label-lg text-label-lg hover:text-primary transition-colors duration-200"
             href="/contact.html"
             >Contact</a
           >
@@ -393,6 +400,7 @@
         </div>
       </div>
     </header>
+
     <main>
       <!-- 2. Hero Section -->
       <section class="relative overflow-hidden pt-16 pb-14 lg:pt-24 lg:pb-20">
@@ -467,7 +475,8 @@
             <!-- Card 1: Call Us -->
             <a
               class="group bg-surface-container-lowest border border-outline-variant rounded-xl p-6 hover:-translate-y-1.5 hover:shadow-ambient transition-all duration-300"
-              href="tel:+919845732329">
+              href="tel:+919110632329"
+              target="_blank">
               <div
                 class="w-12 h-12 rounded-xl bg-primary-fixed text-primary flex items-center justify-center mb-5 group-hover:bg-primary-container group-hover:text-on-primary transition-colors">
                 <span class="material-symbols-outlined">call</span>
@@ -478,7 +487,7 @@
               </p>
               <h2
                 class="mt-2 font-headline-sm text-headline-sm text-on-surface">
-                +919845732329
+                +91 9110632329
               </h2>
               <p class="mt-1 font-body-md text-body-md text-on-surface-variant">
                 Direct agency desk line
@@ -1024,195 +1033,231 @@
         </div>
       </section>
     </main>
+
     <!-- 7. Dark Corporate Footer -->
     <footer
-      class="bg-inverse-surface text-inverse-on-surface border-t border-outline-variant">
-      <div class="w-full max-w-7xl mx-auto px-margin py-space-xl">
+      class="bg-inverse-surface dark:bg-inverse-surface border-t border-outline-variant dark:border-outline"
+      style="background-color: rgb(9, 19, 41)">
+      <div class="w-full max-w-7xl mx-auto px-margin py-16">
         <div
-          class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-outline/30">
-          <!-- Brand & Summary -->
+          class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-12 pb-12 border-b border-outline/40">
           <div class="lg:col-span-4 space-y-4">
-            <a class="inline-block" href="/index.html">
-              <img
-                alt="Sunrisers Digital Hub"
-                class="h-10 w-auto object-contain"
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBO3iwN0vkBosblDf5DbE9tpF2eLEOUy_UCrpYO_1Fk0dwz4w1KO2OWMhSOW_hcJ_abJKQHdHJpTehp1XvODKghM776MJGFSVvkAq7NtLjUNOVaH3vmt__IZFgZGGAHpiQNrbTWvnS3YJRSM9dUrn0x-uDnLuBkx7yLVY0xST8f66uX3UyI7mMnBPlqA2fJorUxSkMNZKSm7a5u6gwKVKMTxQ5XrEBHI5iTQ9KOvEfztMkhz8Br4DTQnA" />
-            </a>
+            <a class="inline-flex items-center gap-2.5" href="/index.html"
+              ><span
+                class="bg-white rounded-md px-2.5 py-1.5 inline-flex items-center"
+                style="
+                  border: 1.5px solid rgb(251, 191, 36);
+                  box-shadow: rgba(245, 158, 11, 0.28) 0px 0px 14px;
+                ">
+                <img
+                  src="/images/logo.webp"
+                  alt="Sunrisers Digital Hub"
+                  class="h-12 w-full object-contain" /></span
+            ></a>
             <p
-              class="font-body-md text-body-md text-inverse-on-surface/80 max-w-sm">
-              A modern digital marketing and growth agency in Bangalore helping
-              ambitious B2B and consumer brands scale through performance media,
-              branding, and high-craft web experiences.
+              class="font-body-md text-body-md text-inverse-on-surface/80 max-w-md">
+              Sunrisers Digital Hub helps businesses build a stronger online
+              presence through digital marketing, website development and
+              practical digital solutions.
             </p>
-            <!-- Social Media Icon Links -->
-            <div class="flex items-center gap-3 pt-2">
-              <a
-                aria-label="LinkedIn"
-                class="w-9 h-9 rounded-full bg-on-surface/40 border border-outline/40 flex items-center justify-center text-inverse-on-surface/80 hover:text-inverse-primary hover:border-inverse-primary transition-colors"
-                href="#">
-                <span class="font-label-sm text-label-sm">in</span>
-              </a>
-              <a
-                aria-label="Instagram"
-                class="w-9 h-9 rounded-full bg-on-surface/40 border border-outline/40 flex items-center justify-center text-inverse-on-surface/80 hover:text-inverse-primary hover:border-inverse-primary transition-colors"
-                href="#">
-                <span class="font-label-sm text-label-sm">IG</span>
-              </a>
-              <a
-                aria-label="YouTube"
-                class="w-9 h-9 rounded-full bg-on-surface/40 border border-outline/40 flex items-center justify-center text-inverse-on-surface/80 hover:text-inverse-primary hover:border-inverse-primary transition-colors"
-                href="#">
-                <span class="font-label-sm text-label-sm">YT</span>
-              </a>
-              <a
-                aria-label="Facebook"
-                class="w-9 h-9 rounded-full bg-on-surface/40 border border-outline/40 flex items-center justify-center text-inverse-on-surface/80 hover:text-inverse-primary hover:border-inverse-primary transition-colors"
-                href="#">
-                <span class="font-label-sm text-label-sm">FB</span>
-              </a>
-            </div>
           </div>
-          <!-- Quick Links -->
-          <div class="lg:col-span-2">
-            <h3
-              class="font-label-lg text-label-lg text-inverse-on-surface mb-4">
+          <div class="lg:col-span-2 space-y-4">
+            <h3 class="font-headline-sm text-headline-sm text-on-primary">
               Quick Links
             </h3>
-            <ul class="space-y-2.5">
+            <ul class="space-y-3">
               <li>
                 <a
-                  class="font-body-md text-body-md text-inverse-on-surface/80 hover:text-inverse-primary transition-colors"
-                  href="#"
+                  class="font-body-md text-body-md text-inverse-on-surface/80 hover:text-inverse-primary transition-colors duration-200"
+                  href="#top"
+                  >Home</a
+                >
+              </li>
+              <li>
+                <a
+                  class="font-body-md text-body-md text-inverse-on-surface/80 hover:text-inverse-primary transition-colors duration-200"
+                  href="#about"
                   >About Us</a
                 >
               </li>
               <li>
                 <a
-                  class="font-body-md text-body-md text-inverse-on-surface/80 hover:text-inverse-primary transition-colors"
-                  href="#"
-                  >Case Studies</a
-                >
-              </li>
-              <li>
-                <a
-                  class="font-body-md text-body-md text-inverse-on-surface/80 hover:text-inverse-primary transition-colors"
-                  href="#"
+                  class="font-body-md text-body-md text-inverse-on-surface/80 hover:text-inverse-primary transition-colors duration-200"
+                  href="#services"
                   >Services</a
                 >
               </li>
               <li>
                 <a
-                  class="font-label-lg text-label-lg text-inverse-primary"
-                  href="#consultation"
+                  class="font-body-md text-body-md text-inverse-on-surface/80 hover:text-inverse-primary transition-colors duration-200"
+                  href="#why-us"
+                  >Why Us</a
+                >
+              </li>
+              <li>
+                <a
+                  class="font-body-md text-body-md text-inverse-on-surface/80 hover:text-inverse-primary transition-colors duration-200"
+                  href="#work"
+                  >Portfolio</a
+                >
+              </li>
+              <li>
+                <a
+                  class="font-body-md text-body-md text-inverse-on-surface/80 hover:text-inverse-primary transition-colors duration-200"
+                  href="/blogs.html"
+                  >Blogs</a
+                >
+              </li>
+              <li>
+                <a
+                  class="font-body-md text-body-md text-inverse-on-surface/80 hover:text-inverse-primary transition-colors duration-200"
+                  href="/contact.html#consultation"
                   >Contact</a
                 >
               </li>
             </ul>
           </div>
-          <!-- Services -->
-          <div class="lg:col-span-3">
-            <h3
-              class="font-label-lg text-label-lg text-inverse-on-surface mb-4">
+          <div class="lg:col-span-3 space-y-4">
+            <h3 class="font-headline-sm text-headline-sm text-on-primary">
               Services
             </h3>
-            <ul class="space-y-2.5">
+            <ul class="space-y-3">
               <li>
                 <a
-                  class="font-body-md text-body-md text-inverse-on-surface/80 hover:text-inverse-primary transition-colors"
-                  href="#"
+                  class="font-body-md text-body-md text-inverse-on-surface/80 hover:text-inverse-primary transition-colors duration-200"
+                  href="#services"
                   >Digital Marketing</a
                 >
               </li>
               <li>
                 <a
-                  class="font-body-md text-body-md text-inverse-on-surface/80 hover:text-inverse-primary transition-colors"
-                  href="#"
-                  >Google Ads &amp; Paid Media</a
+                  class="font-body-md text-body-md text-inverse-on-surface/80 hover:text-inverse-primary transition-colors duration-200"
+                  href="#services"
+                  >Website Development</a
                 >
               </li>
               <li>
                 <a
-                  class="font-body-md text-body-md text-inverse-on-surface/80 hover:text-inverse-primary transition-colors"
-                  href="#"
-                  >Branding &amp; Promotion</a
+                  class="font-body-md text-body-md text-inverse-on-surface/80 hover:text-inverse-primary transition-colors duration-200"
+                  href="#services"
+                  >SEO Services</a
                 >
               </li>
               <li>
                 <a
-                  class="font-body-md text-body-md text-inverse-on-surface/80 hover:text-inverse-primary transition-colors"
-                  href="#"
-                  >Website Design &amp; Development</a
+                  class="font-body-md text-body-md text-inverse-on-surface/80 hover:text-inverse-primary transition-colors duration-200"
+                  href="#services"
+                  >Paid Ads</a
+                >
+              </li>
+              <li>
+                <a
+                  class="font-body-md text-body-md text-inverse-on-surface/80 hover:text-inverse-primary transition-colors duration-200"
+                  href="#services"
+                  >Creative Design</a
                 >
               </li>
             </ul>
           </div>
-          <!-- Contact Details -->
-          <div class="lg:col-span-3">
-            <h3
-              class="font-label-lg text-label-lg text-inverse-on-surface mb-4">
+          <div class="lg:col-span-3 space-y-4">
+            <h3 class="font-headline-sm text-headline-sm text-on-primary">
               Contact
             </h3>
-            <ul
-              class="space-y-3 font-body-md text-body-md text-inverse-on-surface/80">
-              <li class="flex items-start gap-2.5">
-                <span
-                  class="material-symbols-outlined text-inverse-primary text-[20px] mt-0.5"
-                  >phone</span
-                >
+            <ul class="space-y-3">
+              <li class="font-body-md text-body-md text-inverse-on-surface/80">
                 <a
-                  class="hover:text-inverse-primary transition-colors"
+                  class="font-body-md text-body-md text-inverse-on-surface/80 hover:text-inverse-primary transition-colors duration-200"
                   href="tel:+919110632329"
                   target="_blank"
                   >+91-9110632329</a
                 >
               </li>
-              <li class="flex items-start gap-2.5">
-                <span
-                  class="material-symbols-outlined text-[18px] text-inverse-primary mt-0.5"
-                  >mail</span
-                >
+              <li>
                 <a
-                  class="hover:text-inverse-primary transition-colors break-all"
+                  class="font-body-md text-body-md text-inverse-on-surface/80 hover:text-inverse-primary transition-colors duration-200"
                   href="mailto:info@sunrisersdigitalhub.com"
+                  target="_blank"
                   >info@sunrisersdigitalhub.com</a
                 >
               </li>
-              <li class="flex items-start gap-2.5">
-                <span
-                  class="material-symbols-outlined text-[18px] text-inverse-primary mt-0.5"
-                  >location_on</span
-                >
+              <li class="font-body-md text-body-md text-inverse-on-surface/80">
                 <a
-                  class="hover:text-inverse-primary transition-colors break-all"
+                  class="font-body-md text-body-md text-inverse-on-surface/80 hover:text-inverse-primary transition-colors duration-200"
                   href="https://maps.google.com/?cid=5194668251400133982&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAMYASAF"
                   target="_blank"
-                  >Indiranagar, 100 Feet Road, Bangalore, India</a
+                  >Bangalore, India</a
                 >
               </li>
             </ul>
+            <div class="flex items-center gap-4 pt-2">
+              <a
+                href="https://www.facebook.com/sunrisersdigitalhub"
+                target="_blank"
+                aria-label="Facebook"
+                class="text-inverse-on-surface/80 hover:text-inverse-primary transition-colors duration-200">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="icon icon-tabler icons-tabler-outline icon-tabler-brand-facebook">
+                  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                  <path
+                    d="M7 10v4h3v7h4v-7h3l1 -4h-4v-2a1 1 0 0 1 1 -1h3v-4h-3a5 5 0 0 0 -5 5v2h-3" />
+                </svg>
+              </a>
+              <a
+                href="https://www.instagram.com/sunrisersdigitalhub"
+                target="_blank"
+                aria-label="Instagram"
+                class="text-inverse-on-surface/80 hover:text-inverse-primary transition-colors duration-200">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="icon icon-tabler icons-tabler-outline icon-tabler-brand-instagram">
+                  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                  <path
+                    d="M3 7a4 4 0 0 1 4 -4h10a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-10a4 4 0 0 1 -4 -4l0 -10" />
+                  <path d="M8.5 12a3.5 3.5 0 1 0 7 0a3.5 3.5 0 0 0 -7 0" />
+                  <path d="M17 7v.01" />
+                </svg>
+              </a>
+            </div>
           </div>
         </div>
-        <!-- Copyright Bar -->
         <div
-          class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+          class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4">
           <p class="font-body-md text-body-md text-inverse-on-surface/80">
             © 2026 Sunrisers Digital Hub. All rights reserved.
           </p>
           <div class="flex items-center gap-6">
             <a
-              class="font-body-md text-body-md text-inverse-on-surface/80 hover:text-inverse-primary transition-colors"
-              href="#"
+              class="font-body-md text-body-md text-inverse-on-surface/80 hover:text-inverse-primary transition-colors duration-200"
+              href="/privacy-policy.html"
               >Privacy Policy</a
             >
             <a
-              class="font-body-md text-body-md text-inverse-on-surface/80 hover:text-inverse-primary transition-colors"
-              href="#"
-              >Terms of Service</a
+              class="font-body-md text-body-md text-inverse-on-surface/80 hover:text-inverse-primary transition-colors duration-200"
+              href="/terms-and-conditions.html"
+              >Terms &amp; Conditions</a
             >
           </div>
         </div>
       </div>
     </footer>
+
     <!-- Interactive Scripts -->
     <script type="text/javascript">
       // Mobile Menu Toggle
@@ -1304,12 +1349,5 @@
       //   });
       // }
     </script>
-
-    <script
-      async
-      src="https://whatsform.com/launcher.js"
-      id="wf-widget"
-      data-id="qq_uhV"
-      data-message="Message on WhatsApp"></script>
   </body>
 </html>
